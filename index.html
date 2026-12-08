@@ -62,15 +62,6 @@ main li{line-height:1.85;margin:.55em 0}
 .group p{margin:4px 0}
 .group h3 a{color:inherit;text-decoration:none}
 .group h3 a:hover{text-decoration:underline;text-underline-offset:4px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px}
-
-.tile{display:block;text-decoration:none;color:var(--ink);background:transparent}
-.tile img.photo{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;background:#fff;padding:8px;border:1px solid #e3e3dc;transition:box-shadow .25s ease}
-.tile:hover img.photo{box-shadow:0 12px 30px rgba(0,0,0,.5)}
-.tile .cap{padding:14px 2px 0}
-.tile .cap h3{font-family:var(--serif);font-size:19px;line-height:1.45;font-weight:600;margin:0;color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:transparent;transition:text-decoration-color .35s ease}
-.tile:hover .cap h3{text-decoration-color:var(--ink)}
-.tile .cap .t-foot{font-size:13.5px;line-height:1.65;color:var(--soft);margin:6px 0 2px;max-width:none}
 
 .entry{padding:18px 0 16px;border-bottom:1px solid var(--line);max-width:44em}
 .entry p{max-width:none}
@@ -79,14 +70,46 @@ main li{line-height:1.85;margin:.55em 0}
 .entry p:first-child a:hover{text-decoration:underline;text-underline-offset:5px}
 .entry p+p{margin:8px 0 0;color:var(--soft);font-size:15.5px}
 
-.stiles{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 18px;margin-top:20px}
-.stile{display:block;text-decoration:none;color:var(--ink);background:transparent}
-.stile img.photo{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;background:#fff;padding:8px;border:1px solid #e3e3dc;transition:box-shadow .25s ease}
-.stile:hover img.photo{box-shadow:0 10px 24px rgba(0,0,0,.5)}
-.stile .cap{padding:10px 2px 0}
-.stile .cap h3{font-family:var(--serif);font-size:16px;line-height:1.45;font-weight:700;margin:0;color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:transparent;transition:text-decoration-color .35s ease}
-.stile:hover .cap h3{text-decoration-color:var(--ink)}
-@media(max-width:640px){.stiles{grid-template-columns:repeat(2,1fr);gap:18px 12px}}
+.wcards{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px 20px}
+.wcards li{margin:0}
+.wcard{display:flex;flex-direction:column;height:100%;background:var(--cardgrad);border:1px solid var(--line);border-radius:10px;padding:0 18px 20px;color:var(--ink);text-decoration:none}
+.wcard:hover{border-color:var(--amber)}
+.w-band{position:relative;background:var(--amber);color:#1a1a1a;font-family:var(--serif);font-weight:700;font-size:17.5px;line-height:1.55;text-align:center;padding:13px 10px 11px;margin:0 -18px;border-radius:9px 9px 0 0;min-height:79px;display:flex;align-items:center;justify-content:center}
+.w-band:after{content:"";position:absolute;left:50%;bottom:-8px;transform:translateX(-50%);width:0;height:0;border-left:8px solid transparent;border-right:8px solid transparent;border-top:9px solid var(--amber)}
+.w-band .arr{color:inherit}
+.wcard .w-sub{display:block;margin:17px 0 0;color:var(--soft);font-size:14.5px;line-height:1.7;text-align:center}
+.wcard .w-img{display:block;width:100%;max-width:220px;height:auto;margin:24px auto 0}
+.scard .s-img{display:block;width:100%;max-width:220px;height:auto;margin:18px auto 0}
+@media(max-width:1000px){.wcards{grid-template-columns:repeat(2,1fr)}.scards{grid-template-columns:repeat(2,1fr)}.ocards{grid-template-columns:repeat(2,1fr)}}
+
+.sound{border-bottom:1px solid var(--line);padding:16px 0 14px;max-width:44em}
+.sound .s-name{font-family:var(--serif);font-size:19px;font-weight:600;margin:0;max-width:none}
+.sound .s-name a{color:var(--ink);text-decoration:none}
+.sound .s-name a:hover{text-decoration:underline;text-underline-offset:5px}
+.sound .s-range{font-size:13px;color:var(--soft);margin:2px 0 0;max-width:none}
+.sound .s-sub{margin:5px 0 0;color:var(--soft);font-size:14.5px;line-height:1.7;max-width:none}
+.hzbar{height:14px;border-radius:999px;background:linear-gradient(90deg,#2c476e,#7fd4c1 8%,#ffb347 22%,#2c476e 24%);margin:10px 0 6px}
+.ocards{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.ocards li{margin:0}
+.ocard{display:flex;flex-direction:column;height:100%;background:var(--cardgrad);border:1px solid var(--line);border-radius:10px;padding:22px 18px 20px;color:var(--ink);text-decoration:none}
+.ocard:hover{border-color:var(--amber)}
+.o-num{align-self:flex-start;background:var(--amber);color:#1a1a1a;font-weight:800;font-size:15px;letter-spacing:.08em;border-radius:999px;padding:4px 14px;margin:0 0 14px}
+.o-title{font-family:var(--serif);font-size:21px;font-weight:700;line-height:1.5;margin:0 0 8px}
+.ocard p{margin:0;color:var(--soft);font-size:14.5px;line-height:1.75;max-width:none}
+.bridge{text-align:center;margin:72px 0 0}
+.bridge span{position:relative;display:inline-block;background:var(--amber);color:#1a1a1a;font-family:var(--serif);font-weight:700;font-size:20px;line-height:1.5;padding:12px 26px;border-radius:999px}
+.bridge span:after{content:"";position:absolute;left:50%;bottom:-8px;transform:translateX(-50%);width:0;height:0;border-left:8px solid transparent;border-right:8px solid transparent;border-top:9px solid var(--amber)}
+.bridge + .card{margin-top:34px}
+.scards{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px 20px}
+.scards li{margin:0}
+.scard{display:flex;flex-direction:column;height:100%;background:var(--cardgrad);border:1px solid var(--line);border-radius:10px;padding:0 18px 20px}
+.s-tag{align-self:flex-start;background:var(--teal);color:#0b1526;font-weight:700;font-size:13.5px;line-height:1.5;padding:5px 13px;margin:16px 0 0;border-radius:999px}
+.s-head{font-family:var(--serif);font-size:20px;font-weight:700;line-height:1.55;margin:12px 0 0;max-width:none;min-height:62px;display:flex;align-items:center}
+.s-head a{color:var(--ink);text-decoration:none}
+.s-head a:hover{text-decoration:underline;text-underline-offset:5px}
+.s-text{margin:10px 0 0;color:var(--soft);font-size:14.5px;line-height:1.8;max-width:none}
+.s-links{margin:auto 0 0;padding-top:14px;font-size:14.5px;line-height:1.9;max-width:none}
+.s-links a{font-weight:600}
 .video{border-left:4px solid var(--amber);padding-left:16px}
 section[id]{scroll-margin-top:20px}
 
@@ -100,10 +123,15 @@ footer a:hover{text-decoration:underline}
   header{padding:44px 16px 38px}
   header h1{font-size:36px}
   main{padding:4px 14px 56px}
-  .grid{grid-template-columns:1fr}
   .card{margin-top:52px}
   .card.panel,.card.caution{padding:22px 18px}
   .card h2{font-size:23px}
+  .wcards{grid-template-columns:1fr}
+  .w-band{font-size:16px}
+  .ocards{grid-template-columns:1fr}
+  .scards{grid-template-columns:1fr}
+  .bridge{margin-top:52px}
+  .bridge span{font-size:17px;padding:10px 20px}
 }
 
 </style>
@@ -121,53 +149,98 @@ footer a:hover{text-decoration:underline}
 <a href="category-upstairs.html">上の階の音</a><a href="category-neighbors.html">隣・外の音</a><a href="category-home.html">家の中の音</a><a href="category-own.html">自分の音</a><a href="category-own-basics.html">自分の音の基礎</a><a href="#listen">今すぐ聴く</a>
 </nav>
 <main>
-<section class="card" id="guide">
-<h2><span>♪</span> 1．気になる音に悩んでいる人へ ― 読んで選ぶ</h2>
-<p>マスキング音は、音を消すための音ではありません。<br>気になる音を、別の音で目立たなくするものです。<br>このページでは、その仕組みと、悩み別の記事をまとめました。<br>「どこから聞こえる音か」で探せるようになっているので、まずは自分の悩みに近いところから読んでみてください。</p>
-<div class="group"><h3><a href="category-upstairs.html">上の階の音</a></h3><div class="grid">
-<a class="tile" href="footsteps.html"><img class="photo" src="images/footsteps.webp" alt="月明かりの夜のリビングルーム"><div class="cap"><h3>上階の足音</h3><p class="t-foot">ドスンとした中低音が気になるときに</p></div></a>
-<a class="tile" href="water.html"><img class="photo" src="images/water.webp" alt="夜の洗面所・水回り"><div class="cap"><h3>上の階の水の音</h3><p class="t-foot">トイレやシャワーの水の音が気になるときに</p></div></a>
-<a class="tile" href="children-running-baby.html"><img class="photo" src="images/consultation.webp" alt="相談する人のイラスト"><div class="cap"><h3>上階の子どもの走る音・赤ちゃんの泣き声が気になるとき</h3><p class="t-foot">走る音と泣き声は、マスキングが難しい場合があります</p></div></a>
-</div></div>
-<div class="group"><h3><a href="category-neighbors.html">隣・外の音</a></h3><div class="grid">
-<a class="tile" href="voices.html"><img class="photo" src="images/voices.webp" alt="雨の夜、窓から見える街並み"><div class="cap"><h3>話し声・赤ちゃんの声</h3><p class="t-foot">隣の部屋や上の階の話し声が気になるときに</p></div></a>
-<a class="tile" href="dog.html"><img class="photo" src="images/dog.webp" alt="夜、窓辺にいる犬のイラスト"><div class="cap"><h3>隣の犬の吠え声</h3><p class="t-foot">吠え声は、マスキングだけでは隠しにくい場合があります</p></div></a>
-<a class="tile" href="machine.html"><img class="photo" src="images/machine.webp" alt="夜の屋上と換気設備、街の夜景"><div class="cap"><h3>室外機・エコキュートなどの機械音</h3><p class="t-foot">低い唸り音や運転音が気になるときに</p></div></a>
-<a class="tile" href="construction.html"><img class="photo" src="images/construction.webp" alt="昼間、窓から見える工事現場と街並み"><div class="cap"><h3>工事・交通の音</h3><p class="t-foot">高い・突然の音は、マスキングが難しい場合があります</p></div></a>
-</div></div>
-<div class="group"><h3><a href="category-home.html">家の中の音</a></h3><div class="grid">
-<a class="tile" href="snoring.html"><img class="photo" src="images/snoring.webp" alt="暖炉のある山小屋の夜"><div class="cap"><h3>同居人のいびき</h3><p class="t-foot">同居人や家族のいびきが気になるときに</p></div></a>
-<a class="tile" href="family.html"><img class="photo" src="images/family.webp" alt="夜のシェアハウスのダイニング"><div class="cap"><h3>家族の物音・シェアハウス</h3><p class="t-foot">家族の物音や、シェアハウスの生活音が気になるときに</p></div></a>
-<a class="tile" href="laundry.html"><img class="photo" src="images/laundry.webp" alt="夜の洗濯コーナー"><div class="cap"><h3>洗濯機・乾燥機の運転音</h3><p class="t-foot">低い運転音や振動音が気になるときに</p></div></a>
-</div></div>
-<p><a href="masking.html">マスキング音の仕組みについて、詳しく読む →</a>　｜　<a href="earplugs.html">耳栓・イヤーマフの選び方 →</a>　｜　<a href="earplugs.html">耳栓とマスキング音の併用 →</a>　｜　<a href="listening-guide.html">マスキング音の聴き方 →</a>　｜　<a href="noise-measurement.html">騒音測定アプリの使い方と限界 →</a>　｜　<a href="faq.html">よくある質問 →</a></p>
+<section class="card" id="can">
+<h2><span>✦</span> このサイトでできること</h2>
+<ul class="ocards">
+<li><a class="ocard" href="#listen"><span class="o-num">01</span><span class="o-title">聴く</span><p>気になる音の種類に合わせて作った、8時間のマスキング音です。<br>まずは控えめな音量で試してみてください。</p></a></li>
+<li><a class="ocard" href="#guide"><span class="o-num">02</span><span class="o-title">読む</span><p>悩み別の記事を、「どこから聞こえる音か」でグループに分けています。<br>自分の悩みに近いところから読んでみてください。</p></a></li>
+<li><a class="ocard" href="app.html" target="_blank" rel="noopener"><span class="o-num">03</span><span class="o-title">測る</span><p>アプリに先がけて公開している、ブラウザで使えるWeb版「騒音測定器（自動録音）」です。<br>iPhone・Android・PCで使えます。</p></a></li>
+<li><a class="ocard" href="noise-record.html"><span class="o-num">04</span><span class="o-title">記録する</span><p>相談のときに効くのは、感情ではなく記録です。<br>そのまま印刷して使える、騒音の記録シートを用意しました。</p></a></li>
+</ul>
 </section>
+<section class="card" id="guide">
+<h2><span>♪</span> こんな音に困っていませんか？</h2>
+<p>マスキング音は、音を消すための音ではありません。<br>気になる音を、別の音で目立たなくするものです。<br>このページでは、悩み別の記事と、その仕組みをまとめました。<br>「どこから聞こえる音か」でグループに分けているので、まずは自分の悩みに近いところから読んでみてください。</p>
+<div class="group"><h3><a href="category-upstairs.html">上の階の音</a></h3>
+<ul class="wcards">
+<li><a class="wcard" href="footsteps.html"><span class="w-band">上の階の足音が、ドスンと響いて気になる <span class="arr">→</span></span><img class="w-img" src="images/worry-footsteps.webp" alt="上の階の足音が、ドスンと響いて気になる"><span class="w-sub">「ドスン」という足音は重量衝撃音と呼ばれる音で、床や柱を伝わって届きます</span></a></li>
+<li><a class="wcard" href="water.html"><span class="w-band">上の階のトイレやシャワーの水の音が聞こえてくる <span class="arr">→</span></span><img class="w-img" src="images/worry-water.webp" alt="上の階のトイレやシャワーの水の音が聞こえてくる"><span class="w-sub">マスキング音は、音の始まりの落差を小さくするためのものです</span></a></li>
+<li><a class="wcard" href="children-running-baby.html"><span class="w-band">上の階の子どもの走る音と、赤ちゃんの泣き声が気になる <span class="arr">→</span></span><img class="w-img" src="images/worry-children.webp" alt="上の階の子どもの走る音と、赤ちゃんの泣き声が気になる"><span class="w-sub">走る音と泣き声は、マスキングが難しい場合があります</span></a></li>
+</ul></div>
+<div class="group"><h3><a href="category-neighbors.html">隣・外の音</a></h3>
+<ul class="wcards">
+<li><a class="wcard" href="voices.html"><span class="w-band">隣の部屋や上の階の話し声が気になる <span class="arr">→</span></span><img class="w-img" src="images/worry-voices.webp" alt="隣の部屋や上の階の話し声が気になる"><span class="w-sub">言葉として意味が分かってしまうから、ほかの音より気になりやすいと言われます</span></a></li>
+<li><a class="wcard" href="dog.html"><span class="w-band">隣の犬の吠え声が気になる <span class="arr">→</span></span><img class="w-img" src="images/worry-dog.webp" alt="隣の犬の吠え声が気になる"><span class="w-sub">吠え声は、マスキングだけでは隠しにくい場合があります</span></a></li>
+<li><a class="wcard" href="machine.html"><span class="w-band">室外機・エコキュートなどの機械音が気になる <span class="arr">→</span></span><img class="w-img" src="images/worry-machine.webp" alt="室外機・エコキュートなどの機械音が気になる"><span class="w-sub">低い唸り音や運転音が気になるときに</span></a></li>
+<li><a class="wcard" href="construction.html"><span class="w-band">工事・交通の音が気になる <span class="arr">→</span></span><img class="w-img" src="images/worry-construction.webp" alt="工事・交通の音が気になる"><span class="w-sub">高い・突然の音は、マスキングが難しい場合があります</span></a></li>
+</ul></div>
+<div class="group"><h3><a href="category-home.html">家の中の音</a></h3>
+<ul class="wcards">
+<li><a class="wcard" href="snoring.html"><span class="w-band">同居人や家族のいびきが気になる <span class="arr">→</span></span><img class="w-img" src="images/worry-snoring.webp" alt="同居人や家族のいびきが気になる"><span class="w-sub">マスキング音は、いびきを治す音ではなく、聞く側が眠りに入りやすくするための音です</span></a></li>
+<li><a class="wcard" href="family.html"><span class="w-band">家族の物音や、シェアハウスの生活音が気になる <span class="arr">→</span></span><img class="w-img" src="images/worry-family.webp" alt="家族の物音や、シェアハウスの生活音が気になる"><span class="w-sub">家族や同居人の生活音は「一つの音」ではなく、話し声・物音・水音などが重なったものです</span></a></li>
+<li><a class="wcard" href="laundry.html"><span class="w-band">洗濯機・乾燥機の低い運転音や振動音が気になる <span class="arr">→</span></span><img class="w-img" src="images/worry-laundry.webp" alt="洗濯機・乾燥機の低い運転音や振動音が気になる"><span class="w-sub">洗濯機の音は「ずっと同じ音」ではなく、洗い・すすぎ・脱水と、行程ごとに性質が変わります</span></a></li>
+</ul></div>
+<div class="group"><h3>もっと知りたい人は</h3>
+<div class="entry"><p><a href="masking.html">マスキング音の仕組みについて、詳しく読む →</a></p></div>
+<div class="entry"><p><a href="earplugs.html">耳栓・イヤーマフの選び方 →</a></p></div>
+<div class="entry"><p><a href="earplugs.html">耳栓とマスキング音の併用 →</a></p></div>
+<div class="entry"><p><a href="listening-guide.html">マスキング音の聴き方 →</a></p></div>
+<div class="entry"><p><a href="noise-measurement.html">騒音測定アプリの使い方と限界 →</a></p></div>
+<div class="entry"><p><a href="faq.html">よくある質問 →</a></p></div>
+</div>
+</section>
+<div class="bridge"><span>じゃあ、どうすればいいの？</span></div>
+<section class="card" id="answer">
+<h2><span>♪</span> その音には、この音と、この方法</h2>
+<p>気になる音ごとに、合わせるマスキング音と、詳しい記事への入口をまとめました。<br>効果の感じ方には、個人差と環境差があります。<br>まずは控えめな音量で試して、自分に合うか確かめてください。</p>
+<div class="group"><h3><a href="category-upstairs.html">上の階の音</a></h3>
+<ul class="scards">
+<li><div class="scard"><p class="s-tag">低い音で、紛らわせる</p><p class="s-head"><a href="footsteps.html">足音の帯域に寄せた、低い音のマスキング音</a></p><img class="s-img" src="images/solution-footsteps.webp" alt="足音の帯域に寄せた、低い音のマスキング音"><p class="s-text">足音は、40～1000Hzくらいの低い音が中心の目安です。<br>音量は控えめに。足音が少し紛れてくるくらいから試すのがコツです。</p><p class="s-links"><a href="footsteps.html">記事で詳しく読む →</a><br><a href="https://youtu.be/NpHzsBqDEic" target="_blank" rel="noopener noreferrer">▶ 8時間のマスキング音を聴く</a></p></div></li>
+<li><div class="scard"><p class="s-tag">落差を、小さく</p><p class="s-head"><a href="water.html">始まりと終わりの落差を、埋める音</a></p><img class="s-img" src="images/solution-water.webp" alt="始まりと終わりの落差を、埋める音"><p class="s-text">水の音は、急に始まって、急に止まる音。<br>その「始まり」と「終わり」の落差が、気になりやすさの中心です。<br>水の音用は、ピンクノイズ 200～4000Hz です。</p><p class="s-links"><a href="water.html">記事で詳しく読む →</a><br><a href="https://www.youtube.com/watch?v=M8ZBCSO5eYM" target="_blank" rel="noopener noreferrer">▶ 8時間のマスキング音を聴く</a></p></div></li>
+<li><div class="scard"><p class="s-tag">次の一手は、記録と相談</p><p class="s-head"><a href="children-running-baby.html">マスキングが難しい音です</a></p><img class="s-img" src="images/solution-children.webp" alt="マスキングが難しい音です"><p class="s-text">走る音は足音と同じ重量衝撃音で、泣き声は「意味のある音」として耳が拾いやすい音です。<br>紛らわせる工夫と、効かないときの次の一手（記録と、管理会社を通した相談）を、記事にまとめました。</p><p class="s-links"><a href="children-running-baby.html">まず記事から読む →</a></p></div></li>
+</ul></div>
+<div class="group"><h3><a href="category-neighbors.html">隣・外の音</a></h3>
+<ul class="scards">
+<li><div class="scard"><p class="s-tag">聞き取れないくらいに</p><p class="s-head"><a href="voices.html">声に近い帯域の音で、紛れさせる</a></p><img class="s-img" src="images/solution-voices.webp" alt="声に近い帯域の音で、紛れさせる"><p class="s-text">声は、言葉として意味が分かってしまうから気になりやすい音。<br>目標は、声を消すことではなく、聞き取れないくらいに紛れさせることです。<br>男性の声は低め、女性の声は高めの帯域が中心です。</p><p class="s-links"><a href="voices.html">記事で詳しく読む →</a><br><a href="https://www.youtube.com/watch?v=Mr5GesRa9UY" target="_blank" rel="noopener noreferrer">▶ 男性の声用を聴く</a>　<a href="https://www.youtube.com/watch?v=hLv0L-AHjVg" target="_blank" rel="noopener noreferrer">▶ 女性の声用を聴く</a></p></div></li>
+<li><div class="scard"><p class="s-tag">次の一手は、記録と相談</p><p class="s-head"><a href="dog.html">マスキングだけでは、隠しにくい音です</a></p><img class="s-img" src="images/solution-dog.webp" alt="マスキングだけでは、隠しにくい音です"><p class="s-text">吠え声は、急に始まって、何度も繰り返される突発的な音。<br>マスキングでできるのは、短い吠え声の目立ち方を少し和らげることまでです。<br>効きにくい場合は、記録と耳栓の併用、管理会社への相談が次の一手になります。</p><p class="s-links"><a href="dog.html">まず記事から読む →</a></p></div></li>
+<li><div class="scard"><p class="s-tag">続く音には、続く音を</p><p class="s-head"><a href="machine.html">一定の音を、控えめに流し続ける</a></p><img class="s-img" src="images/solution-machine.webp" alt="一定の音を、控えめに流し続ける"><p class="s-text">機械音は、ずっと続く低い音。<br>同じようにずっと続く、一定の音を控えめに流す方法が合います。<br>このサイトの扱う音の中では、マスキングと相性の良いほうです。</p><p class="s-links"><a href="machine.html">記事で詳しく読む →</a><br><a href="https://www.youtube.com/watch?v=tMno8-D18hE" target="_blank" rel="noopener noreferrer">▶ 8時間のマスキング音を聴く</a></p></div></li>
+<li><div class="scard"><p class="s-tag">音の種類で、効き方が違う</p><p class="s-head"><a href="construction.html">続く低い音は紛れやすく、急な音は紛れにくい</a></p><img class="s-img" src="images/solution-construction.webp" alt="続く低い音は紛れやすく、急な音は紛れにくい"><p class="s-text">その違いが、対策選びの目安になります。<br>工事には終わりがあるので、工期や作業時間帯を確認するだけでも、不安が和らぐ場合があります。</p><p class="s-links"><a href="construction.html">記事で詳しく読む →</a><br><a href="https://www.youtube.com/watch?v=x87GpB0Klyg" target="_blank" rel="noopener noreferrer">▶ 8時間のマスキング音を聴く</a></p></div></li>
+</ul></div>
+<div class="group"><h3><a href="category-home.html">家の中の音</a></h3>
+<ul class="scards">
+<li><div class="scard"><p class="s-tag">聞く側が、眠りに入りやすく</p><p class="s-head"><a href="snoring.html">低めの帯域に寄せた音と、使い方の工夫</a></p><img class="s-img" src="images/solution-snoring.webp" alt="低めの帯域に寄せた音と、使い方の工夫"><p class="s-text">マスキング音は、いびきを治す音ではなく、聞く側が眠りに入りやすくするための音です。<br>いびきの厄介さは、大きさより不規則さ。<br>先に寝てしまう、耳に近い場所で流す、といった工夫も効きます。</p><p class="s-links"><a href="snoring.html">記事で詳しく読む →</a><br><a href="https://www.youtube.com/watch?v=DJ9sSwd09YA" target="_blank" rel="noopener noreferrer">▶ 8時間のマスキング音を聴く</a></p></div></li>
+<li><div class="scard"><p class="s-tag">重なった音に</p><p class="s-head"><a href="family.html">気になる音の帯域に近い音を、控えめに</a></p><img class="s-img" src="images/solution-family.webp" alt="気になる音の帯域に近い音を、控えめに"><p class="s-text">家族の生活音は、話し声・物音・水音などが重なったもの。<br>気になる音の帯域に近い音を控えめに流すマスキングで、物音を目立たなくできる場合があります。</p><p class="s-links"><a href="family.html">記事で詳しく読む →</a><br><a href="https://www.youtube.com/watch?v=Vz9EMyYTPdk" target="_blank" rel="noopener noreferrer">▶ 8時間のマスキング音を聴く</a></p></div></li>
+<li><div class="scard"><p class="s-tag">行程で、音が変わる</p><p class="s-head"><a href="laundry.html">一定の運転音には、合わせやすい</a></p><img class="s-img" src="images/solution-laundry.webp" alt="一定の運転音には、合わせやすい"><p class="s-text">洗濯機の音は、洗い・すすぎ・脱水と、行程ごとに性質が変わります。<br>いちばん目立つのは脱水のピーク。<br>マスキングは一定した運転音には合わせやすい一方、脱水の急なピークは紛らわせにくい面があります。</p><p class="s-links"><a href="laundry.html">記事で詳しく読む →</a><br><a href="https://www.youtube.com/watch?v=lRdkYCFl8PE" target="_blank" rel="noopener noreferrer">▶ 8時間のマスキング音を聴く</a></p></div></li>
+</ul></div>
+</section>
+<div class="bridge"><span>でも、自分の音は大丈夫？</span></div>
 <section class="card">
-<h2><span>🔇</span> 2．自分の音が周りに聞こえていないか、気になる人へ</h2>
+<h2><span>🔇</span> 自分の音が迷惑になっていないか、気になるときは</h2>
 <p>ここは大事なところなので、先に言っておきます。<br>自分の部屋でマスキング音を流しても、自分の音が隣に漏れる量は減りません。<br>自分の音への対策は、音そのものを小さくする工夫や、時間帯の選び方、ヘッドホンや練習用グッズといった、別の考え方が必要です。</p>
+<div class="group"><h3><a href="category-own.html">自分の音</a></h3>
+<ul class="wcards">
+<li><a class="wcard" href="own-footsteps.html"><span class="w-band">自分の足音が、下の階に響いていないか気になる <span class="arr">→</span></span><img class="w-img" src="images/worry-own-footsteps.webp" alt="自分の足音が、下の階に響いていないか気になる"><span class="w-sub">足が床に着いたときの衝撃が、床や建物の構造を通って、下の階に伝わる場合があります</span></a></li>
+<li><a class="wcard" href="voice-chat.html"><span class="w-band">ゲームのボイスチャットで、声が漏れるのが気になる <span class="arr">→</span></span><img class="w-img" src="images/worry-voice-chat.webp" alt="ゲームのボイスチャットで、声が漏れるのが気になる"><span class="w-sub">ボイスチャットの声は、普通の話し声と同じように壁やドアの隙間を通って隣に届く場合があります</span></a></li>
+<li><a class="wcard" href="guitar-quiet.html"><span class="w-band">ギターや楽器を、音を出さずに練習したい <span class="arr">→</span></span><img class="w-img" src="images/worry-guitar.webp" alt="ギターや楽器を、音を出さずに練習したい"><span class="w-sub">音を電気信号に変えてヘッドホンで聴く楽器は、音を小さくしやすい考え方です</span></a></li>
+<li><a class="wcard" href="loud-voice.html"><span class="w-band">大きな声・電話・オンライン会議の声が漏れるのが気になる <span class="arr">→</span></span><img class="w-img" src="images/worry-loud-voice.webp" alt="大きな声・電話・オンライン会議の声が漏れるのが気になる"><span class="w-sub">話し声は、壁を通るだけでなく、ドアや窓の隙間からも、漏れる場合があります</span></a></li>
+<li><a class="wcard" href="children-pets-own.html"><span class="w-band">自分の家の子どもの音・ペットの音が気になるとき <span class="arr">→</span></span><img class="w-img" src="images/worry-children-pets-own.webp" alt="自分の家の子どもの音・ペットの音が気になるとき"><span class="w-sub">目標は「なくす」ことではなく、音が出る場所と時間帯をずらすことです</span></a></li>
+<li><a class="wcard" href="appliances-time.html"><span class="w-band">洗濯機や掃除機など、家電の音と時間帯が気になる <span class="arr">→</span></span><img class="w-img" src="images/worry-appliances.webp" alt="洗濯機や掃除機など、家電の音と時間帯が気になる"><span class="w-sub">洗濯機や掃除機の音は、運転音そのものと、床に伝わる振動の、両方で伝わる場合があります</span></a></li>
+<li><a class="wcard" href="piano-drums-singing.html"><span class="w-band">ピアノ・ドラム・歌の練習を、静かにしたい <span class="arr">→</span></span><img class="w-img" src="images/worry-piano.webp" alt="ピアノ・ドラム・歌の練習を、静かにしたい"><span class="w-sub">電子ピアノのように、音量を調整できる楽器は、音を小さくしやすい場合があります</span></a></li>
+<li><a class="wcard" href="complaint-response.html"><span class="w-band">苦情が来たときの対応に困っている <span class="arr">→</span></span><img class="w-img" src="images/worry-complaint.webp" alt="苦情が来たときの対応に困っている"><span class="w-sub">苦情が来たら、まずはあわてないこと。事実を整理するところから始まります</span></a></li>
+<li><a class="wcard" href="moving-room-check.html"><span class="w-band">引っ越しのときの挨拶と、部屋選びのチェックが気になる <span class="arr">→</span></span><img class="w-img" src="images/worry-moving.webp" alt="引っ越しのときの挨拶と、部屋選びのチェックが気になる"><span class="w-sub">内見は昼間の短い時間。夜の様子までは、その場では分かりません</span></a></li>
+<li><a class="wcard" href="soundproof-booth-choice.html"><span class="w-band">防音ブースの選び方で迷っている <span class="arr">→</span></span><img class="w-img" src="images/worry-booth.webp" alt="防音ブースの選び方で迷っている"><span class="w-sub">防音ブースは「部屋の中の小さな部屋」。音を消すものではなく、減らすものです</span></a></li>
+<li><a class="wcard" href="headphones-headset-choice.html"><span class="w-band">ヘッドホンやヘッドセットの選び方で迷っている <span class="arr">→</span></span><img class="w-img" src="images/worry-headphones.webp" alt="ヘッドホンやヘッドセットの選び方で迷っている"><span class="w-sub">楽器の練習用、マスキング音を聴く用、ボイスチャット用では、求めるものが違います</span></a></li>
+<li><a class="wcard" href="rental-reform.html"><span class="w-band">賃貸の防音リフォームと、原状回復のことが知りたい <span class="arr">→</span></span><img class="w-img" src="images/worry-rental.webp" alt="賃貸の防音リフォームと、原状回復のことが知りたい"><span class="w-sub">壁や床、天井に手を加える工事は、原則として事前に管理会社や大家さんの確認が必要です</span></a></li>
+<li><a class="wcard" href="building-rules.html"><span class="w-band">管理規約の読み方が知りたい <span class="arr">→</span></span><img class="w-img" src="images/worry-rules.webp" alt="管理規約の読み方が知りたい"><span class="w-sub">管理規約は、建物によって内容が違います。まずは、自分の建物の規約や使用細則を確認してみてください</span></a></li>
+</ul>
+<div class="entry"><p><a href="experience.html">運営者の体験談 ― 「音楽がうるさい」と言われ続けた話 →</a></p><p>苦情が来てから、直接話して和解するまでの記録です。</p></div>
+</div>
 <div class="group"><h3><a href="category-own-basics.html">自分の音の基礎</a></h3>
 <div class="entry"><p><a href="own-sound.html">自分の音が隣に迷惑にならないようにするには →</a></p></div>
-<div class="entry"><p><a href="masking.html">遮音・吸音・マスキングの違い →</a></p></div><div class="entry"><p><a href="voice-absorption.html">話し声と吸音材の仕組み →</a></p></div>
+<div class="entry"><p><a href="masking.html">遮音・吸音・マスキングの違い →</a></p></div>
+<div class="entry"><p><a href="voice-absorption.html">話し声と吸音材の仕組み →</a></p></div>
 <div class="entry"><p><a href="diy-soundproof-room.html">防音室を自作するときの考え方 →</a></p></div>
 <div class="entry"><p><a href="soundproof-goods.html">吸音材・防音カーテン・防音シート・防音パーテーションの違い →</a></p></div>
-</div>
-<div class="group"><h3><a href="category-own.html">自分の音</a></h3>
-<div class="grid">
-<a class="tile" href="own-footsteps.html"><img class="photo" src="images/quiet-habits.webp" alt="静かに暮らす工夫のイラスト"><div class="cap"><h3>自分の足音が下の階に響いていないか気になるとき</h3></div></a>
-<a class="tile" href="voice-chat.html"><img class="photo" src="images/two-rooms.webp" alt="2つの部屋のイラスト"><div class="cap"><h3>ゲームのボイスチャットで声が漏れるのが気になるとき</h3></div></a>
-<a class="tile" href="guitar-quiet.html"><img class="photo" src="images/guitar.webp" alt="夜、ヘッドホンでギターを練習する人のイラスト"><div class="cap"><h3>ギターや楽器を音を出さずに練習したいとき</h3></div></a>
-<a class="tile" href="loud-voice.html"><img class="photo" src="images/wall-night.webp" alt="夜の壁のイラスト"><div class="cap"><h3>大きな声・電話・オンライン会議の声が漏れるのが気になるとき</h3></div></a>
-<a class="tile" href="children-pets-own.html"><img class="photo" src="images/daytime-living.webp" alt="昼間のリビングルーム"><div class="cap"><h3>自分の家の子どもの音・ペットの音が気になるとき</h3></div></a>
-<a class="tile" href="appliances-time.html"><img class="photo" src="images/balcony.webp" alt="夜のベランダと室外機"><div class="cap"><h3>洗濯機や掃除機など、家電の音と時間帯</h3></div></a>
-<a class="tile" href="piano-drums-singing.html"><img class="photo" src="images/piano-drums.webp" alt="夕方の部屋のピアノとドラムパッド"><div class="cap"><h3>ピアノ・ドラム・歌の練習を静かにしたいとき</h3></div></a>
-<a class="tile" href="complaint-response.html"><img class="photo" src="images/complaint.webp" alt="隣人と穏やかに話し合う様子のイラスト"><div class="cap"><h3>苦情が来たときの対応</h3></div></a>
-<a class="tile" href="experience.html"><img class="photo" src="images/experience.webp" alt="夜のリビングで、床に重ねた防音マットの上の台に載ったパソコン"><div class="cap"><h3>「音楽がうるさい」と言われ続けた話</h3></div></a>
-<a class="tile" href="moving-room-check.html"><img class="photo" src="images/moving.webp" alt="引っ越しの段ボールがある明るい部屋のイラスト"><div class="cap"><h3>引っ越しのときの挨拶と、部屋選びのチェック</h3></div></a>
-<a class="tile" href="soundproof-booth-choice.html"><img class="photo" src="images/booth.webp" alt="部屋の中の小さな防音ブースのイラスト"><div class="cap"><h3>防音ブースの選び方</h3></div></a>
-<a class="tile" href="headphones-headset-choice.html"><img class="photo" src="images/headphones.webp" alt="デスクに並ぶヘッドホンとヘッドセットのイラスト"><div class="cap"><h3>ヘッドホンやヘッドセットの選び方</h3></div></a>
-<a class="tile" href="rental-reform.html"><img class="photo" src="images/rental.webp" alt="賃貸の部屋のリフォームの様子のイラスト"><div class="cap"><h3>賃貸の防音リフォームと原状回復</h3></div></a>
-<a class="tile" href="building-rules.html"><img class="photo" src="images/rules.webp" alt="書類と建物の模型のイラスト"><div class="cap"><h3>管理規約の読み方</h3></div></a>
-</div>
 </div>
 <p class="note">自分の音の悩みは、実際に使うグッズで解決することも多い悩みです。<br>そのため、このテーマの記事では、役に立ちそうなグッズを、広告であることを明記したうえで紹介しています。</p>
 </section>
@@ -182,18 +255,58 @@ footer a:hover{text-decoration:underline}
 <section class="card" id="listen">
 <h2><span>▶</span> 今すぐ聴く ― 気になる音から選ぶ</h2>
 <p>気になる音の種類に合わせて作った、8時間のマスキング音です。<br>音を消すものではないので、そこだけ先に。<br>まずは控えめな音量で試してみてください。<br>詳しい選び方は、それぞれの記事と「マスキング音の聴き方」にまとめています。</p>
-<div class="stiles">
-<a class="stile" href="https://youtu.be/NpHzsBqDEic" target="_blank" rel="noopener noreferrer"><img class="photo" src="images/footsteps.webp" alt="月明かりの夜のリビングルーム"><div class="cap"><h3>上階の足音</h3></div></a>
-<a class="stile" href="https://www.youtube.com/watch?v=Mr5GesRa9UY" target="_blank" rel="noopener noreferrer"><img class="photo" src="images/voices.webp" alt="雨の夜、窓から見える街並み"><div class="cap"><h3>話し声（男性の声）</h3></div></a>
-<a class="stile" href="https://www.youtube.com/watch?v=hLv0L-AHjVg" target="_blank" rel="noopener noreferrer"><img class="photo" src="images/voices.webp" alt="雨の夜、窓から見える街並み"><div class="cap"><h3>話し声（女性の声）</h3></div></a>
-<a class="stile" href="https://www.youtube.com/watch?v=DJ9sSwd09YA" target="_blank" rel="noopener noreferrer"><img class="photo" src="images/snoring.webp" alt="暖炉のある山小屋の夜"><div class="cap"><h3>いびき</h3></div></a>
-<a class="stile" href="https://www.youtube.com/watch?v=tMno8-D18hE" target="_blank" rel="noopener noreferrer"><img class="photo" src="images/machine.webp" alt="夜の屋上と換気設備、街の夜景"><div class="cap"><h3>室外機・エコキュートなどの機械音</h3></div></a>
-<a class="stile" href="https://www.youtube.com/watch?v=M8ZBCSO5eYM" target="_blank" rel="noopener noreferrer"><img class="photo" src="images/water.webp" alt="夜の洗面所・水回り"><div class="cap"><h3>上の階の水の音</h3></div></a>
-<a class="stile" href="https://www.youtube.com/watch?v=Vz9EMyYTPdk" target="_blank" rel="noopener noreferrer"><img class="photo" src="images/family.webp" alt="夜のシェアハウスのダイニング"><div class="cap"><h3>家族の物音・シェアハウス</h3></div></a>
-<a class="stile" href="https://www.youtube.com/watch?v=lRdkYCFl8PE" target="_blank" rel="noopener noreferrer"><img class="photo" src="images/laundry.webp" alt="夜の洗濯コーナー"><div class="cap"><h3>洗濯機・乾燥機の運転音</h3></div></a>
-<a class="stile" href="https://www.youtube.com/watch?v=x87GpB0Klyg" target="_blank" rel="noopener noreferrer"><img class="photo" src="images/construction.webp" alt="昼間、窓から見える工事現場と街並み"><div class="cap"><h3>工事・交通の音</h3></div></a>
-<a class="stile" href="children-running-baby.html"><img class="photo" src="images/consultation.webp" alt="相談する人のイラスト"><div class="cap"><h3>上階の子どもの走る音・赤ちゃんの泣き声</h3></div></a>
-<a class="stile" href="dog.html"><img class="photo" src="images/dog.webp" alt="夜、窓辺にいる犬のイラスト"><div class="cap"><h3>隣の犬の吠え声</h3></div></a>
+<div class="sound">
+<p class="s-name"><a href="https://youtu.be/NpHzsBqDEic" target="_blank" rel="noopener noreferrer">▶ 上階の足音</a></p>
+<div class="hzbar" role="img" aria-label="40から1000ヘルツの範囲を示すバー"></div>
+<p class="s-range">帯域の目安：40～1000Hz</p>
+</div>
+<div class="sound">
+<p class="s-name"><a href="https://www.youtube.com/watch?v=Mr5GesRa9UY" target="_blank" rel="noopener noreferrer">▶ 話し声（男性の声）</a></p>
+<div class="hzbar" role="img" aria-label="男性の声、80から3000ヘルツの範囲を示すバー"></div>
+<p class="s-range">帯域の目安：80～3000Hz</p>
+</div>
+<div class="sound">
+<p class="s-name"><a href="https://www.youtube.com/watch?v=hLv0L-AHjVg" target="_blank" rel="noopener noreferrer">▶ 話し声（女性の声）</a></p>
+<div class="hzbar" role="img" aria-label="女性の声、150から5000ヘルツの範囲を示すバー"></div>
+<p class="s-range">帯域の目安：150～5000Hz</p>
+</div>
+<div class="sound">
+<p class="s-name"><a href="https://www.youtube.com/watch?v=DJ9sSwd09YA" target="_blank" rel="noopener noreferrer">▶ いびき</a></p>
+<div class="hzbar" role="img" aria-label="50から800ヘルツの範囲を示すバー"></div>
+<p class="s-range">帯域の目安：50～800Hz</p>
+</div>
+<div class="sound">
+<p class="s-name"><a href="https://www.youtube.com/watch?v=tMno8-D18hE" target="_blank" rel="noopener noreferrer">▶ 室外機・エコキュートなどの機械音</a></p>
+<div class="hzbar" role="img" aria-label="40から1000ヘルツの範囲を示すバー"></div>
+<p class="s-range">帯域の目安：40～1000Hz</p>
+</div>
+<div class="sound">
+<p class="s-name"><a href="https://www.youtube.com/watch?v=M8ZBCSO5eYM" target="_blank" rel="noopener noreferrer">▶ 上の階の水の音</a></p>
+<div class="hzbar" role="img" aria-label="200から4000ヘルツの範囲を示すバー"></div>
+<p class="s-range">帯域の目安：200～4000Hz</p>
+</div>
+<div class="sound">
+<p class="s-name"><a href="https://www.youtube.com/watch?v=Vz9EMyYTPdk" target="_blank" rel="noopener noreferrer">▶ 家族の物音・シェアハウス</a></p>
+<div class="hzbar" role="img" aria-label="80から4000ヘルツの範囲を示すバー"></div>
+<p class="s-range">帯域の目安：80～4000Hz</p>
+</div>
+<div class="sound">
+<p class="s-name"><a href="https://www.youtube.com/watch?v=lRdkYCFl8PE" target="_blank" rel="noopener noreferrer">▶ 洗濯機・乾燥機の運転音</a></p>
+<div class="hzbar" role="img" aria-label="40から800ヘルツの範囲を示すバー"></div>
+<p class="s-range">帯域の目安：40～800Hz</p>
+</div>
+<div class="sound">
+<p class="s-name"><a href="https://www.youtube.com/watch?v=x87GpB0Klyg" target="_blank" rel="noopener noreferrer">▶ 工事・交通の音</a></p>
+<div class="hzbar" role="img" aria-label="30から800ヘルツの範囲を示すバー"></div>
+<p class="s-range">帯域の目安：30～800Hz</p>
+</div>
+<div class="sound">
+<p class="s-name"><a href="children-running-baby.html">上階の子どもの走る音・赤ちゃんの泣き声</a></p>
+<p class="s-sub">走る音と泣き声は、マスキングが難しい場合があります。まず記事から読んでみてください</p>
+</div>
+<div class="sound">
+<p class="s-name"><a href="dog.html">隣の犬の吠え声</a></p>
+<p class="s-sub">吠え声は、マスキングだけでは隠しにくい場合があります。まず記事から読んでみてください</p>
 </div>
 <p><a class="btn" href="https://www.youtube.com/playlist?list=PLbwpCl6jXd9s" target="_blank" rel="noopener noreferrer">▶ 状況別の8時間マスキング音まとめ（再生リスト）</a></p>
 <p class="note">帯域（Hz）の数字は目安です。<br>住環境や人によって合う音は変わります。<br>音量は控えめに。<br>詳しくは<a href="listening-guide.html">マスキング音の聴き方</a>へ。</p>
