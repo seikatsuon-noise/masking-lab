@@ -18,132 +18,126 @@
 <meta name="twitter:description" content="マスキング音とは、気になる音を消す音ではなく、一定の音で目立たなくする音のことです。仕組み、音量のコツ、帯域の選び方、研究データで分かっていることを、分かりやすく説明します。">
 <meta name="twitter:image" content="https://seikatsuon-noise.github.io/masking-lab/ogp.jpg">
 <style>
-:root{--navy:#0b1526;--navy2:#13243f;--card:#162c4d;--line:#2c476e;--ink:#eef2f7;--soft:#c3d0e2;--amber:#ffb347;--amber2:#ffd08a;--teal:#7fd4c1}
+:root{--navy:#0b1526;--navy2:#13243f;--card:#162c4d;--line:#2c476e;--ink:#eef2f7;--soft:#c3d0e2;--mute:#8fb4d8;--amber:#ffb347;--amber2:#ffd08a;--teal:#7fd4c1;--deep:#0f2140;--cardgrad:linear-gradient(180deg,#182f52,#142846);--serif:"Hiragino Mincho ProN","Hiragino Mincho Pro","YuMincho","Yu Mincho","Noto Serif JP",Georgia,serif}
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:var(--navy);color:var(--ink);line-height:1.85}
-a{color:var(--amber2)}
-header{position:relative;overflow:hidden;padding:64px 20px 56px;text-align:center;background:radial-gradient(600px 260px at 78% 18%,rgba(255,211,138,.28),transparent 60%),radial-gradient(500px 220px at 12% 8%,rgba(127,212,193,.18),transparent 60%),linear-gradient(180deg,#1a3358,#0b1526)}
-header:before{content:"";position:absolute;top:22px;right:11%;width:62px;height:62px;border-radius:50%;background:transparent;box-shadow:20px 10px 0 0 #ffe9b8;filter:drop-shadow(0 0 18px rgba(255,211,138,.55));transform:rotate(-18deg)}
-header:after{content:"✦　✦　　✦　✦　　　✦　✦";position:absolute;top:18px;left:8%;color:#8fb4d8;letter-spacing:8px;opacity:.7}
-header h1{position:relative;margin:0 0 8px;font-size:38px;line-height:1.3;letter-spacing:.02em}
-header.sub{position:relative;margin:0 0 16px;color:var(--amber2);font-weight:700;letter-spacing:.14em;font-size:14px}
-header p.lead{position:relative;margin:0 auto;max-width:680px;color:#dbe6f2}
-main{max-width:860px;margin:0 auto;padding:8px 20px 56px}
-.card{background:linear-gradient(180deg,#182f52,#142846);border:1px solid var(--line);border-radius:18px;padding:26px;margin:24px 0;box-shadow:0 12px 30px rgba(0,0,0,.28)}
-.card h2{margin:0 0 14px;font-size:23px}
-.card h3{margin:24px 0 8px;font-size:19px}
-.card hr{border:none;border-top:1px solid var(--line);margin:24px 0 0}
-.card h2 span{color:var(--teal)}
-.worries{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
-.worry{background:#0f2140;border:1px solid #2c476e;border-radius:14px;padding:18px;transition:transform.15s}
-.worry:hover{transform:translateY(-3px);border-color:#5b86b8}
-.worry.icon{font-size:30px;line-height:1}
-.worry strong{display:block;font-size:18px;margin:8px 0 6px}
-.worry p{margin:0;color:var(--soft);font-size:15px}
-.btn{display:inline-block;background:var(--amber);color:#1a1a1a;font-weight:800;text-decoration:none;padding:12px 22px;border-radius:999px;margin-top:14px;box-shadow:0 6px 18px rgba(255,179,71,.35)}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:var(--navy);color:var(--ink);font-size:17px;line-height:1.9;letter-spacing:.01em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--amber2);text-underline-offset:3px}
+a:focus-visible,.btn:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+strong{font-weight:750}
+.note{font-size:13.5px;line-height:1.8;color:var(--soft)}
+.btn{display:inline-block;background:var(--amber);color:#1a1a1a;font-weight:800;text-decoration:none;padding:13px 24px;border-radius:999px;margin-top:14px}
 .btn:hover{background:var(--amber2)}
-.video{border-left:4px solid var(--amber);padding-left:16px}
-.pill{display:inline-block;background:#1e3d66;color:#cfe3ff;border-radius:999px;padding:2px 10px;font-size:13px;margin:0 6px 6px 0}
-.note{font-size:14px;color:var(--soft)}
-footer{border-top:1px solid var(--line);padding:24px 20px;text-align:center;font-size:14px;color:var(--soft)}
-@media(max-width:560px){header h1{font-size:30px}header:before{right:2%;width:44px;height:44px;box-shadow:14px 7px 0 0 #ffe9b8}}
+.pill{display:inline-block;background:#1e3d66;color:#cfe3ff;border-radius:999px;padding:3px 12px;font-size:13.5px;font-weight:600;margin:0 6px 6px 0}
 
-.research{background:linear-gradient(180deg,#182f52,#142846);border:1px solid var(--line);border-radius:18px;padding:26px;margin:24px 0;box-shadow:0 12px 30px rgba(0,0,0,.28)}
-.research>h2{margin:0 0 14px;font-size:26px}
-.research-items{margin-top:8px}
-.research-item{border-top:1px solid var(--line);padding:18px 0 4px 16px;margin-top:18px}
-.research-item h3{margin:0 0 8px;font-size:19px}
-.research-item p{margin:0 0 14px}
-.hero{margin:24px 0 0;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+header{position:relative;overflow:hidden;background:radial-gradient(600px 260px at 78% 18%,rgba(255,211,138,.28),transparent 60%),radial-gradient(500px 220px at 12% 8%,rgba(127,212,193,.18),transparent 60%),linear-gradient(180deg,#1a3358,#0b1526);border-top:6px solid var(--amber);color:var(--ink);padding:56px 20px 48px;text-align:left}
+header:before{content:"";position:absolute;top:22px;right:11%;width:62px;height:62px;border-radius:50%;background:transparent;box-shadow:20px 10px 0 0 #ffe9b8;filter:drop-shadow(0 0 18px rgba(255,211,138,.55));transform:rotate(-18deg)}
+header:after{content:"✦　✦　　✦　✦　　　✦　✦";position:absolute;top:18px;left:8%;color:#8fb4d8;letter-spacing:8px;opacity:.7;font-size:14px}
+header>*{position:relative;max-width:1180px;margin-left:auto;margin-right:auto}
+header .sub{margin:0 0 12px;color:var(--amber2);font-weight:700;letter-spacing:.3em;font-size:12.5px}
+header h1{font-family:var(--serif);margin:0 0 14px;font-size:52px;line-height:1.25;letter-spacing:.02em;font-weight:600;color:var(--ink)}
+header p.lead{margin:0;color:#dbe6f2;max-width:640px;font-size:16.5px;line-height:1.9}
+header .btn.ghost{background:transparent;color:#ffd08a;border:1px solid var(--amber)}
+header .cat{margin:0 0 16px}
+header .cat span{display:inline-block;border:1px solid var(--amber);color:#ffd08a;font-size:12.5px;font-weight:700;letter-spacing:.22em;padding:4px 14px;border-radius:999px}
+
+.gnav{max-width:1180px;margin:0 auto;padding:16px 18px 13px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 30px}
+.gnav a{color:var(--soft);text-decoration:none;font-size:13.5px;font-weight:600;letter-spacing:.14em;line-height:1.6}
+.gnav a:hover{color:var(--amber2);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:640px){.gnav{gap:6px 20px;padding:13px 14px 11px}}
+
+main{max-width:1180px;margin:0 auto;padding:8px 18px 72px}
+main p{margin:0 0 1.7em;line-height:1.9}
+main li{line-height:1.85;margin:.55em 0}
+.hero{margin:30px 0 6px;background:#fff;padding:8px;border:1px solid #e3e3dc}
 .hero img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
-.hero figcaption{padding:10px 16px;font-size:14px;color:var(--soft);background:#0f2140}
-.hero-css{margin:24px 0 0;border-radius:18px;border:1px solid var(--line);padding:36px 20px;text-align:center;font-size:52px;background:linear-gradient(135deg,#1a3358,#13243f)}
-.summary{background:#0f2140;border:1px solid #2c476e;border-radius:18px;padding:20px 26px;margin:24px 0}
-.summary h2{margin:0 0 10px;font-size:20px}
+.hero figcaption{padding:10px 6px 2px;font-size:13.5px;color:var(--soft)}
+.card,.summary,.research{max-width:780px;border:1px solid var(--line);border-radius:8px;padding:30px 32px;margin:30px 0 0;box-shadow:none}
+.card{background:var(--cardgrad)}
+.card h2{font-family:var(--serif);font-size:25px;line-height:1.45;color:var(--ink);margin:0 0 16px;padding-bottom:10px;border-bottom:1px solid var(--line);font-weight:600}
+.card h3{font-family:var(--serif);font-size:19px;line-height:1.55;color:var(--ink);margin:26px 0 8px}
+.summary{background:var(--deep);border-left:5px solid var(--amber)}
+.summary h2{font-family:var(--serif);font-size:20px;color:var(--ink);margin:0 0 10px;padding-bottom:10px;border-bottom:1px solid var(--line);font-weight:600}
 .summary ul{margin:0;padding-left:20px}
 .summary li{margin:6px 0}
+.research{background:var(--cardgrad)}
+.research>h2{font-family:var(--serif);margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid var(--line);font-size:27px;color:var(--ink);font-weight:600}
+.research-items{margin-top:8px}
+.research-item{border-top:1px solid var(--line);padding:18px 0 4px 20px;margin-top:18px}
+.research-item h3{font-family:var(--serif);margin:0 0 8px;font-size:19px;color:var(--ink);font-weight:600}
+.research-item p{margin:0 0 1em}
+.research-item ul{margin:0;padding-left:20px}
+.kicker{font-family:var(--serif);font-size:13px;letter-spacing:.4em;color:var(--amber2);margin:0 0 8px;font-weight:600}
+.lead-p{font-size:1.06em;color:var(--ink)}
+.article-lead{max-width:780px;margin:20px 0 0;font-size:1.06em;color:var(--ink)}
+.pullquote{max-width:780px;margin:30px 0 0;padding:4px 0 4px 22px;border-left:5px solid var(--amber)}
+.pullquote p{font-family:var(--serif);font-size:24px;line-height:1.6;color:var(--ink);margin:0}
+.card .pullquote{max-width:none;margin:22px 0 2px}
+.imgbreak{max-width:780px;margin:30px 0 4px;background:#fff;padding:8px;border:1px solid #e3e3dc}
+.imgbreak img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.imgbreak figcaption{padding:10px 6px 2px;font-size:13.5px;color:var(--soft)}
+section[id]{scroll-margin-top:20px}
+
+footer{max-width:1180px;margin:64px auto 0;padding:18px 18px 44px;border-top:2px solid var(--line);font-size:13.5px;color:var(--soft);text-align:left}
+footer p{margin:4px 0}
+footer a{color:var(--amber2);text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+@media(max-width:640px){
+  body{font-size:16px;line-height:1.9}
+  header{padding:44px 16px 38px}
+  header h1{font-size:36px}
+  main{padding:4px 14px 56px}
+  .card,.summary,.research{padding:22px 18px}
+  .pullquote p{font-size:21px}
+}
+
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8420931320409991" crossorigin="anonymous"></script>
 
-<style id="readability-improvements">
-/* Readability improvements: CSS only. Content, links and structure are unchanged.
-   Color roles: navy/white = base, amber = action/key points, teal = reference links/focus. */
-html{scroll-behavior:smooth}
-body{font-size:17px;line-height:1.95;letter-spacing:.01em;background:linear-gradient(180deg,#0d1a30 0,var(--navy) 340px);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-main{max-width:840px;padding:12px 22px 72px}
-main p{color:#d8e3f0;margin:0 0 1.8em}
-main strong{color:#ffffff;font-weight:750}
-main li{line-height:1.85;margin:.55em 0;color:#d8e3f0}
-main a:not(.btn){text-underline-offset:3px;text-decoration-thickness:1px}
-main a:not(.btn):hover{color:#ffe1ad}
-.card p a:not(.btn),.card li a:not(.btn),.summary li a:not(.btn){color:#9fe3d4}
-a:focus-visible,.btn:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
-.card{background:linear-gradient(180deg,#1b3459,#172d4e);border-color:#3a5a86;padding:30px 32px;margin:28px 0;box-shadow:0 10px 24px rgba(0,0,0,.22)}
-.summary,.quick{background:#122845;padding:24px 28px;margin:28px 0;box-shadow:0 10px 24px rgba(0,0,0,.18)}
-.quick{border-color:rgba(255,179,71,.78)}
-.card h2{font-size:24px;line-height:1.45;margin:0 0 16px;padding-bottom:10px;border-bottom:1px solid rgba(127,212,193,.25)}
-.summary h2,.quick h2,.toc h2{border-bottom:none;padding-bottom:0}
-.card h3{font-size:19px;line-height:1.55;margin:26px 0 8px;color:#ffd9a0}
-.summary h2,.quick h2{font-size:21px}
-.summary li,.quick li{margin:.5em 0}
-.note{font-size:.92rem;line-height:1.8;color:#bdcddd!important}
-.tbl{font-size:15.5px;line-height:1.75;margin:18px 0}
-.tbl th,.tbl td{padding:12px 14px;border-color:#3a5a86}
-.tbl th{background:#10233f;color:#ffd9a0}
-.tbl td{color:#d8e3f0}
-.tbl tr:nth-child(even) td{background:rgba(255,255,255,.025)}
-.faq dt{font-size:17px;line-height:1.6;margin:22px 0 6px;color:#ffd9a0}
-.faq dd{margin:0 0 14px;color:#d8e3f0}
-.btn{padding:13px 24px;box-shadow:0 6px 16px rgba(255,179,71,.28)}
-section[id]{scroll-margin-top:20px}
-@media(max-width:640px){
-  body{font-size:16px;line-height:1.9}
-  main{padding:8px 14px 56px}
-  header{padding:48px 16px 42px}
-  .card{padding:22px 18px;margin:20px 0;border-radius:16px}
-  .summary,.quick{padding:20px 18px;margin:20px 0}
-  .card h2{font-size:22px}
-  .tbl{font-size:14.5px}
-  .tbl th,.tbl td{padding:9px 10px}
-}
-</style>
 </head>
 <body>
 <header>
 <p class="sub">生活音マスキング研究所</p>
+<p class="cat"><span>基礎ガイド</span></p>
 <h1>マスキング音とは</h1>
 <p class="lead">マスキング音とは、気になる音を消す音ではなく、一定の音で目立たなくする音のことです。</p>
 <p><a class="btn" href="index.html">トップに戻る</a></p>
 </header>
+<nav class="gnav">
+<a href="category-upstairs.html">上の階の音</a><a href="category-neighbors.html">隣・外の音</a><a href="category-home.html">家の中の音</a><a href="category-own.html">自分の音</a><a href="category-own-basics.html">自分の音の基礎</a><a href="index.html#listen">今すぐ聴く</a>
+</nav>
 <main>
 <figure class="hero"><img src="images/masking.webp" alt="夜のデスクとヘッドホン"></figure>
-<section class="summary"><h2>この記事の要点</h2><ul><li>マスキング音とは、気になる音を消す音ではなく、一定の音で目立たなくする音のことです。</li><li>静かな部屋では、小さな音でも目立ちます。</li><li>音量は控えめに近い帯域の音を選ぶ。</li></ul></section>
+<p class="article-lead">上階の足音や話し声、いびきなど、夜に気になる音を目立たなくする方法がマスキング音です。<br>仕組みと音量のコツ、気になる音に合わせた帯域の選び方を、研究データで分かっていることとあわせて説明します。</p>
+<section class="summary"><p class="kicker">01</p><h2>この記事の要点</h2><ul><li>マスキング音とは、気になる音を消す音ではなく、一定の音で目立たなくする音のことです。</li><li>音量は控えめに近い帯域の音を選ぶ。</li></ul></section>
 
-<section class="card"><h2>仕組み</h2><p>静かな部屋では、小さな音でも目立ちます。<br>そこへ、ずっと一定の音を小さく流しておく。すると、気になる音がその音に紛れて、あまり気にならなくなります。<br>これがマスキングの仕組みです。<br>音そのものが消えるわけではありません。</p></section>
-<section class="card"><h2>コツは二つ</h2><p><span class="pill">音量は控えめに</span><span class="pill">近い帯域の音を選ぶ</span></p><p>大きくしすぎると、今度はその音自体が気になってしまいます。<br>足音のような低い音には低い音中心の音、人の声には、もう少し広い帯域の音が合います。<br>合う音は、人によって違います。<br>いろいろ聴き比べて、自分に合う音を見つけてみてください。</p></section>
-<section class="card"><h2>📊 悩み別のHzの目安</h2><p>あくまで目安です。<br>住環境や人によって、中心となる帯域は変わります。</p><p><span class="pill">上階の足音：40～1000Hz程度</span><span class="pill">男性の話し声：低め～中音域</span><span class="pill">女性の話し声：中～高めの音域</span><span class="pill">赤ちゃんの声：高めの音域、急な音</span><span class="pill">いびき：低めの音域</span><span class="pill">室外機・機械音：低めの唸り音</span></p><p>詳しくは、各悩みのページをご覧ください。</p></section>
-<section class="research"><h2>研究データで分かっていること</h2>
-<p>マスキング音の研究は、まだ発展途上です。<br>ここでは、よく引用される研究の結果を、過大な期待にならないようにまとめます。</p>
+<section class="card"><p class="kicker">02</p><h2>仕組み</h2><p class="lead-p">静かな部屋では、小さな音でも目立ちます。<br>そこへ一定の音を小さく流しておくと、<strong>気になる音がその音に紛れて</strong>、あまり気にならなくなります。<br>音そのものが消えるわけではありません。</p><blockquote class="pullquote"><p>音そのものが消えるわけではありません。</p></blockquote></section>
+<section class="card"><p class="kicker">03</p><h2>コツは二つ</h2><p><span class="pill">音量は控えめに</span><span class="pill">近い帯域の音を選ぶ</span></p><p class="lead-p">足音のような低い音には<strong>低音中心の音</strong>、人の声には<strong>もう少し広い帯域の音</strong>が合います。</p></section>
+<section class="card"><p class="kicker">04</p><h2>📊 悩み別のHzの目安</h2><p class="lead-p"><strong>あくまで目安です</strong>。<br>住環境や人によって中心の帯域は変わります。</p><p><span class="pill">上階の足音：40～1000Hz程度</span><span class="pill">男性の話し声：低め～中音域</span><span class="pill">女性の話し声：中～高めの音域</span><span class="pill">赤ちゃんの声：高めの音域、急な音</span><span class="pill">いびき：低めの音域</span><span class="pill">室外機・機械音：低めの唸り音</span></p><p class="note">ノイズ音は、含まれる音の成分の配分によって呼び名が変わります。<br>低い音の成分が強いものはブラウンノイズ、中ほどはピンクノイズ、高い音の成分まで均等に入っているものはホワイトノイズと呼ばれます。<br>このサイトでは、音の感じそのままの言葉で案内します。</p></section>
+<figure class="imgbreak"><img src="images/listening.webp" alt="夜の寝室で眠る人のイラスト"><figcaption>夜の寝室で眠る人のイラスト</figcaption></figure>
+<section class="research"><p class="kicker">05</p><h2>研究データで分かっていること</h2>
+<p class="lead-p">マスキング音の研究は、まだ発展途上です。<br>よく引用される研究結果を、過大な期待にならないようまとめます。</p>
 <div class="research-items">
 <div class="research-item"><h3>ノイズの色の違い</h3>
-<p>ホワイトノイズは、すべての周波数で同じ強さの音です。<br>ピンクノイズは、周波数が上がるごとに3dBずつ弱くなり、雨のような音に聞こえます。<br>ブラウンノイズは、6dBずつ弱くなり、低い音が中心の、深い音に聞こえます。<br>周波数の範囲だけを見れば、ホワイト ＞ ピンク ＞ ブラウンの順に広い、と言えます。ただ、それだけでは、実際のマスキングの効き目は決まりません。</p></div>
+<p>ホワイトノイズは、すべての周波数で同じ強さの音です。<br>ピンクノイズは周波数が上がるごとに3dBずつ弱くなり、雨のような音に聞こえます。<br>ブラウンノイズは6dBずつ弱くなり、低音中心の深い音に聞こえます。<br>周波数範囲の広さは、ホワイト ＞ ピンク ＞ ブラウンの順。ただ、<strong>それだけで効き目は決まりません</strong>。</p></div>
 <div class="research-item"><h3>人間の耳は対数的に聞こえる</h3>
-<p>人間の耳は、周波数を対数的に感じます。つまり、100Hzから200Hzの幅と、1000Hzから2000Hzの幅が、同じくらいの音程の幅に感じられるのです。<br>そのため、ホワイトノイズは高い音のほうが耳に強く感じられ、シャーという耳障りな音に聞こえやすくなります。<br>快適に聴ける音量にすると、低い音のマスキングが弱くなってしまう場合があります。</p></div>
+<p>100Hzから200Hzの幅と、1000Hzから2000Hzの幅が、同じくらいの音程の幅に感じられるのです。<br>そのためホワイトノイズは高い音が強く感じられ、シャーという耳障りな音に聞こえやすくなります。<br>快適な音量では、低い音のマスキングが弱くなる場合があります。</p></div>
 <div class="research-item"><h3>日常の騒音では、ピンクやブラウンが優れる場合がある</h3>
-<p>日常で気になる音の多くは、足音や工事音、交通音など、低い音から中くらいの音が中心です。<br>そうした環境では、ピンクノイズやブラウンノイズのほうが、快適な音量のまま、気になる音の帯域に合わせやすく、実用的に優れる場合があります。<br>「ホワイトが一番マスキングが広いから、一番効く」。<br>そう一概には言えません。</p></div>
+<p>気になる音の多くは、足音や工事音、交通音など、低音から中音が中心。<br>こうした音には、ピンクノイズやブラウンノイズのほうが、快適な音量のまま帯域に合わせやすく、実用的に優れる場合があります。</p></div>
 <div class="research-item"><h3>ブラウンノイズの正確な言い方</h3>
-<p>ブラウンノイズは、「高い音を隠すのが苦手」というより、「高音成分のエネルギー自体が極めて少ないため、金属音のような高音の突発音をかき消すマスキング力は低いが、足音や工事音のような低音の騒音を隠すのは非常に得意」というのが正確です。</p></div>
+<p>ブラウンノイズは、「高い音を隠すのが苦手」というより、「高音成分のエネルギー自体が極めて少なく、金属音のような高音の突発音をかき消すマスキング力は低いが、足音や工事音のような低音の騒音を隠すのは非常に得意」というのが正確です。</p></div>
 <div class="research-item"><h3>集中力について（2024年のメタアナリシス）</h3>
-<p>13件の研究、335人をまとめた分析では、ホワイトノイズとピンクノイズは、注意の困難がある人では、注意課題で小さな改善が見られました。一方、注意の困難がない人では、やや成績が下がる傾向も見られました。<br>効果は人によって違う、ということです。<br>ブラウンノイズは、この分析には含まれていませんでした。つまり、「ブラウンノイズで集中力が上がる」という科学的な証明は、まだ十分ではありません。</p></div>
+<p>13件・335人をまとめた分析では、ホワイトノイズとピンクノイズに、注意の困難がある人の注意課題で小さな改善が見られました。一方、注意の困難がない人では、やや成績が下がる傾向も見られました。<br><strong>効果は人によって違います</strong>。<br>ブラウンノイズは、この分析には含まれていませんでした。</p></div>
 <div class="research-item"><h3>音量について</h3>
-<p>音量が大きすぎると、かえってストレスになる。<br>そんな報告もあります。<br>ある研究では、静かなホワイトノイズ（45dB程度）では集中やストレスが改善したのに対し、65dB程度ではストレスが上がりました。<br>カフェのような70dB程度の環境音が、創造的な課題で良い結果になった、という研究もあります。つまり、「大きいほどいい」ではありません。<br>控えめな音量が基本です。</p></div>
+<p>ある研究では、静かなホワイトノイズ（<strong>45dB程度</strong>）で集中やストレスが改善し、<strong>65dB程度</strong>ではストレスが上がりました。<br>「大きいほどいい」ではありません。<br>控えめな音量が基本です。</p></div>
 <div class="research-item"><h3>睡眠について</h3>
-<p>連続した背景音が、寝つきまでの時間を短くする。<br>そんな報告もあります。<br>ピンクノイズが深い睡眠と関係する、という研究もありますが、実験室での特殊な条件のものも多く、日常の再生で同じ効果が出るとは限りません。<br>確実に言えるのは、急な音の変化を減らすことで目覚めにくくなる、というマスキングの仕組みの部分です。</p></div>
+<p>連続した背景音が、寝つきまでの時間を短くするという報告もあります。<br>ピンクノイズと深い睡眠の関係を示す研究もありますが、実験室の特殊な条件のものも多く、日常で同じ効果が出るとは限りません。<br>確実に言えるのは、急な音の変化を減らして目覚めにくくする、という仕組みの部分です。</p></div>
 <div class="research-item"><h3>いびきのマスキングについて（日本の小規模な実験）</h3>
-<p>日本音響学会で発表された小規模な実験（伊藤ら、日本大学。<br>被験者13人）では、3種類のいびきに対して、5種類のマスキング音（ピンクノイズ、雑踏音、雨の音、音楽2種類）で「いびきに気づく回数」が調べられました。<br>低い音の成分が強いいびきには、低音の強いマスキング音のほうが気づきにくく、高めの成分があるいびきには、その帯域を含む音が気づきにくい傾向がありました。<br>雨の音は、エネルギーの中心が約900Hzにあり、低いタイプのいびきとは帯域が合わなかったため、他の音より気づかれやすい結果でした。一方で、雨の音は「不快でない」という心理的な評価が高い傾向もありました。<br>被験者が少なく、作業中の課題を想定した実験です。<br>あくまで目安として紹介します。</p>
+<p>日本音響学会で発表された実験（伊藤ら、日本大学、被験者13人）では、3種類のいびきに対し、5種類のマスキング音（ピンクノイズ、雑踏音、雨の音、音楽2種類）で「いびきに気づく回数」が調べられました。<br>低音成分の強いいびきには低音の強い音が、高音成分のあるいびきにはその帯域を含む音が、気づきにくい傾向がありました。<br>雨の音は、エネルギーの中心が<strong>約900Hz</strong>で、低いタイプのいびきとは帯域が合わず、他の音より気づかれやすい結果でした。一方、「不快でない」という心理的評価は高い傾向もありました。<br>被験者が少なく、作業中の課題を想定した実験です。</p>
 <p class="note">出典：<a href="http://www2.kthrlab.jp/members/itou/b4/asj.pdf" target="_blank" rel="noopener noreferrer">伊藤春菜・棚橋徹・北原鉄朗「イビキ音のマスキングに関する一検討」日本音響学会（PDF）</a></p></div>
 <div class="research-item"><h3>分かっていないこと</h3>
-<p>ブラウンノイズそのものの、睡眠や集中力への直接の証拠は、まだ少ないです。<br>SNSで広がっている「ブラウンノイズで集中力が上がる」「眠れるようになる」という話は、研究で証明されたものではありません。<br>このサイトでは、そうした言い方はしません。</p></div>
+<p>ブラウンノイズそのものの、睡眠や集中力への直接の証拠はまだ少ないです。<br>SNSで広がる「ブラウンノイズで集中力が上がる」「眠れるようになる」という話は、<strong>研究で証明されたものではありません</strong>。<br>このサイトでは、そうした言い方はしません。</p></div>
 <div class="research-item"><h3>参考にした研究</h3>
 <p class="note">リンク先は英語のサイトです。<br>研究の条件は実験室での課題が中心で、日常の生活音への効果を直接示すものではありません。</p>
 <ul>
@@ -155,12 +149,13 @@ section[id]{scroll-margin-top:20px}
 </div>
 </div>
 </section>
-<section class="card"><h2>どう使えばいいか</h2>
-<p>まずは、気になる音に近い帯域の音を、控えめな音量で、数日試してみてください。<br>合わないと感じたら、別の色のノイズや、雨の音など、別の一定の音を試してみてください。<br>合う音は人によって違います。<br>いろいろ聴き比べて、自分に合う音を見つける。<br>それが一番確実です。</p>
+<blockquote class="pullquote"><p>控えめな音量が基本です。</p></blockquote>
+<section class="card"><p class="kicker">06</p><h2>どう使えばいいか</h2>
+<p class="lead-p">まずは、気になる音に近い帯域の音を、<strong>控えめな音量で</strong>数日試してみてください。<br>合わなければ、音の高さの違うノイズや、雨の音などを。<br>聴き比べて、<strong>自分に合う音を見つけるのが一番確実です</strong>。</p>
 </section>
-<section class="card"><h2>遮音・吸音・マスキングの違い</h2><p>音を小さくする方法は、大きく3つに分けられます。<br>どれも万能ではありません。<strong>遮音</strong>は、音が伝わるのを壁やドアなどで遮ること。<br>重くて隙間のないものほど音を通しにくくなりますが、賃貸で壁を大きく変えるのは難しい場合が多いです。<strong>吸音</strong>は、部屋の中で音が響くのを、カーテンやカーペット、家具などで吸収すること。<br>部屋の響きは小さくなりますが、隣からの音そのものを消すものではありません。<strong>マスキング</strong>は、この記事で紹介している、気になる音を一定の音で目立たなくする方法です。</p><p>選び方の目安は、目的に合わせることです。<br>隣の部屋からの音なら遮音の工夫、部屋の響きが気になるなら吸音の工夫、夜の気になる音ならマスキング。<br>工事や大きな変更が必要な場合は、管理会社や専門家への相談をご検討ください。</p></section>
-<section class="card"><h2>気をつけたいこと</h2><p>マスキング音は、眠りに入りやすくしたり、作業しやすくしたりするための音です。<br>睡眠の質が上がる、騒音が消える、といった効果を保証するものではありません。<br>音量は控えめにしてお使いください。</p></section>
-<section class="card"><h2>🔗 関連ページ</h2><p>・<a href="noise-flow.html">非常識な騒音に悩んだときの対処法｜解決までのフローチャート</a></p></section>
+<section class="card"><p class="kicker">07</p><h2>遮音・吸音・マスキングの違い</h2><p class="lead-p"><strong>遮音</strong>は、音の伝わりを壁やドアなどで遮ること。<br>重くて隙間のないものほど通しにくい一方、賃貸で壁を大きく変えるのは難しい場合が多いです。<strong>吸音</strong>は、部屋の響きをカーテンやカーペット、家具などで吸収すること。<br>響きは小さくなりますが、隣からの音そのものを消すものではありません。<strong>マスキング</strong>は、気になる音を一定の音で目立たなくする方法です。</p><p>隣からの音なら遮音、部屋の響きなら吸音、夜の気になる音ならマスキング、と目的で選びます。<br>工事や大きな変更が必要な場合は、管理会社や専門家への相談をご検討ください。</p></section>
+<section class="card"><p class="kicker">08</p><h2>気をつけたいこと</h2><p class="lead-p">睡眠の質が上がる、騒音が消える、といった<strong>効果を保証するものではありません</strong>。<br>音量は控えめにしてお使いください。</p></section>
+<section class="card"><p class="kicker">09</p><h2>🔗 関連ページ</h2><p>・<a href="noise-flow.html">非常識な騒音に悩んだときの対処法｜解決までのフローチャート</a></p></section>
 
 </main>
 <footer>
