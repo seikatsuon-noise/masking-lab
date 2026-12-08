@@ -98,6 +98,15 @@ section[id]{scroll-margin-top:20px}
   .tbl th,.tbl td{padding:9px 10px}
 }
 </style>
+<style id="contact-form-style">
+.cform label{display:block;font-weight:700;margin:18px 0 6px;color:var(--ink)}
+.cform label .req{color:#ff9d9d;font-size:12px;margin-left:6px}
+.cform label .opt{color:var(--soft);font-size:12px;margin-left:6px;font-weight:400}
+.cform input[type=text],.cform input[type=email],.cform select,.cform textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:8px;font-size:16px;font-family:inherit;background:#0f2140;color:var(--ink)}
+.cform textarea{min-height:160px}
+.cform input:focus,.cform select:focus,.cform textarea:focus{outline:2px solid var(--teal);outline-offset:1px}
+.cform button.btn{border:none;cursor:pointer;font-size:16px;font-family:inherit;margin-top:22px}
+</style>
 </head>
 <body>
 <header>
@@ -108,7 +117,27 @@ section[id]{scroll-margin-top:20px}
 </header>
 <main>
 <section class="card"><h2>フォームについて</h2><p>記事の内容についてのご指摘や、音・対策についてのご質問などがありましたら、下のフォームからお送りください。<br>お名前と返信用メールアドレスは任意です。<br>返信が必要な場合は、返信用メールアドレスをご記入ください。</p><p>個人で運営しているため、返信にお時間をいただく場合があります。<br>内容によっては、返信できない場合もあります。<br>あらかじめご了承ください。</p><p>いただいた情報は、お問い合わせへの対応の目的でのみ使います。<br>詳しくは、<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p></section>
-<section class="card"><h2>お問い合わせフォーム</h2><p><iframe src="https://docs.google.com/forms/d/e/1FAIpQLSc1TueiFVvD1RB6YZRipiLCUaQhdiMv-FOgXCdhSSP0jLJFrw/viewform?embedded=true" width="640" height="1064" frameborder="0" marginheight="0" marginwidth="0" style="max-width:100%">読み込んでいます…</iframe></p><p class="note">フォームが表示されない場合は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSc1TueiFVvD1RB6YZRipiLCUaQhdiMv-FOgXCdhSSP0jLJFrw/viewform" target="_blank" rel="noopener noreferrer">こちらのページ</a>からも開けます。</p></section>
+<section class="card"><h2>お問い合わせフォーム</h2>
+<script>var submitted = false;</script>
+<iframe name="hidden_iframe" id="hidden_iframe" style="display:none;" onload="if(submitted){window.location='https://seikatsuon-noise.github.io/masking-lab/thanks.html';}"></iframe>
+<form class="cform" action="https://docs.google.com/forms/d/e/1FAIpQLSc1TueiFVvD1RB6YZRipiLCUaQhdiMv-FOgXCdhSSP0jLJFrw/formResponse" method="post" target="hidden_iframe" onsubmit="submitted=true;">
+  <label for="f-name">お名前（ハンドルネーム可）<span class="opt">任意</span></label>
+  <input type="text" id="f-name" name="entry.1741929901">
+  <label for="f-email">返信用メールアドレス<span class="opt">任意</span></label>
+  <input type="email" id="f-email" name="entry.1997160060">
+  <label for="f-type">お問い合わせの種類<span class="req">必須</span></label>
+  <select id="f-type" name="entry.403178234" required>
+    <option value="" selected disabled>選択してください</option>
+    <option value="記事の誤りの指摘">記事の誤りの指摘</option>
+    <option value="音・対策についての質問">音・対策についての質問</option>
+    <option value="サイト・動画について">サイト・動画について</option>
+    <option value="その他">その他</option>
+  </select>
+  <label for="f-body">本文<span class="req">必須</span></label>
+  <textarea id="f-body" name="entry.833451739" required></textarea>
+  <button type="submit" class="btn">送信する</button>
+</form>
+<p class="note">送信内容は運営者に届きます。お名前・返信用メールアドレスは任意です（空欄のまま匿名で送信できます）。</p></section>
 
 </main>
 <footer>
