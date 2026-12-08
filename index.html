@@ -30,9 +30,9 @@ strong{font-weight:750}
 .btn:hover{background:var(--amber2)}
 .pill{display:inline-block;background:#1e3d66;color:#cfe3ff;border-radius:999px;padding:3px 12px;font-size:13.5px;font-weight:600;margin:0 6px 6px 0}
 
-header{position:relative;overflow:hidden;background:radial-gradient(600px 260px at 78% 18%,rgba(255,211,138,.28),transparent 60%),radial-gradient(500px 220px at 12% 8%,rgba(127,212,193,.18),transparent 60%),linear-gradient(180deg,#1a3358,#0b1526);border-top:6px solid var(--amber);color:var(--ink);padding:56px 20px 48px;text-align:left}
-header:before{content:"";position:absolute;top:22px;right:11%;width:62px;height:62px;border-radius:50%;background:transparent;box-shadow:20px 10px 0 0 #ffe9b8;filter:drop-shadow(0 0 18px rgba(255,211,138,.55));transform:rotate(-18deg)}
-header:after{content:"✦　✦　　✦　✦　　　✦　✦";position:absolute;top:18px;left:8%;color:#8fb4d8;letter-spacing:8px;opacity:.7;font-size:14px}
+header{position:relative;overflow:hidden;background:radial-gradient(600px 260px at min(78%,calc(50% + 480px)) 18%,rgba(255,211,138,.28),transparent 60%),radial-gradient(500px 220px at max(12%,calc(50% - 480px)) 8%,rgba(127,212,193,.18),transparent 60%),linear-gradient(180deg,#1a3358,#0b1526);border-top:6px solid var(--amber);color:var(--ink);padding:56px 20px 48px;text-align:left}
+header:before{content:"";position:absolute;top:22px;right:max(16px,calc((100% - 1180px)/2 + 24px));width:62px;height:62px;border-radius:50%;background:transparent;box-shadow:20px 10px 0 0 #ffe9b8;filter:drop-shadow(0 0 18px rgba(255,211,138,.55));transform:rotate(-18deg)}
+header:after{content:"✦　✦　　✦　✦　　　✦　✦";position:absolute;top:18px;left:max(16px,calc((100% - 1180px)/2 + 4px));color:#8fb4d8;letter-spacing:8px;opacity:.7;font-size:14px}
 header>*{position:relative;max-width:1180px;margin-left:auto;margin-right:auto}
 header .sub{margin:0 0 12px;color:var(--amber2);font-weight:700;letter-spacing:.3em;font-size:12.5px}
 header h1{font-family:var(--serif);margin:0 0 14px;font-size:52px;line-height:1.25;letter-spacing:.02em;font-weight:600;color:var(--ink)}
