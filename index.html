@@ -77,6 +77,20 @@ main li{line-height:1.85;margin:.55em 0}
 .entry p:first-child a{color:var(--ink);text-decoration:none;font-weight:600}
 .entry p:first-child a:hover{text-decoration:underline;text-underline-offset:5px}
 .entry p+p{margin:8px 0 0;color:var(--soft);font-size:15.5px}
+.xentry{display:flex;align-items:center;gap:16px;background:linear-gradient(180deg,#182f52,#142846);border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:14px;padding:14px 18px;margin:12px 0;max-width:44em}
+.xentry img{width:92px;height:92px;border-radius:50%;flex:none}
+.xentry .xbody{flex:1}
+.xentry p{margin:0;font-family:var(--serif);font-size:20.5px;line-height:1.5}
+.xentry p a{color:var(--ink);text-decoration:none;font-weight:600}
+.xentry p a:hover{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:640px){.xentry img{width:72px;height:72px}.xentry p{font-size:18px}}
+.gchip{display:inline-block;font-family:var(--sans);font-size:12px;font-weight:700;line-height:1.5;padding:3px 10px;border-radius:999px;letter-spacing:.04em}
+.gchip.warn{background:rgba(255,179,71,.14);color:var(--amber);border:1px solid rgba(255,179,71,.5)}
+.gchip.sol{background:rgba(127,212,193,.12);color:var(--teal);border:1px solid rgba(127,212,193,.5)}
+.wcard .gchip{margin:12px 0 0}
+.scard .gchip{margin:16px 0 0}
+.scard:has(.gchip) .s-tag{margin-top:8px}
+.xentry .gchip{margin:0 0 6px}
 
 .wcards{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px 20px}
 .wcards li{margin:0}
@@ -189,13 +203,13 @@ footer a:hover{text-decoration:underline}
 <li><a class="wcard" href="laundry.html"><span class="w-band">洗濯機・乾燥機の低い運転音や振動音が気になる <span class="arr">→</span></span><img class="w-img" src="images/worry-laundry.webp" alt="洗濯機・乾燥機の低い運転音や振動音が気になる"><span class="w-sub">洗濯機の音は「ずっと同じ音」ではなく、洗い・すすぎ・脱水と、行程ごとに性質が変わります</span></a></li>
 </ul></div>
 <div class="group"><h3>もっと知りたい人は</h3>
-<div class="entry"><p><a href="masking.html">マスキング音の仕組みについて、詳しく読む →</a></p></div>
-<div class="entry"><p><a href="earplugs.html">耳栓・イヤーマフの選び方 →</a></p></div>
-<div class="entry"><p><a href="earplugs.html">耳栓とマスキング音の併用 →</a></p></div>
-<div class="entry"><p><a href="listening-guide.html">マスキング音の聴き方 →</a></p></div>
-<div class="entry"><p><a href="noise-measurement.html">騒音測定アプリの使い方と限界 →</a></p></div>
-<div class="entry"><p><a href="sound-level-guide.html">音の大きさの目安｜騒音と認定されるラインはどこ？ →</a></p></div>
-<div class="entry"><p><a href="faq.html">よくある質問 →</a></p></div>
+<div class="xentry"><img src="images/entry-masking.webp" alt="マスキング音の仕組みについて、詳しく読む"><div class="xbody"><span class="gchip sol">仕組みの話</span><br><p><a href="masking.html">マスキング音の仕組みについて、詳しく読む →</a></p></div></div>
+<div class="xentry"><img src="images/guide-earplugs.webp" alt="耳栓・イヤーマフの選び方"><div class="xbody"><span class="gchip sol">道具の選び方</span><br><p><a href="earplugs.html">耳栓・イヤーマフの選び方 →</a></p></div></div>
+<div class="xentry"><img src="images/guide-combo.webp" alt="耳栓とマスキング音の併用"><div class="xbody"><span class="gchip sol">使い方の工夫</span><br><p><a href="earplugs.html">耳栓とマスキング音の併用 →</a></p></div></div>
+<div class="xentry"><img src="images/guide-listening.webp" alt="マスキング音の聴き方"><div class="xbody"><span class="gchip sol">聴き方</span><br><p><a href="listening-guide.html">マスキング音の聴き方 →</a></p></div></div>
+<div class="xentry"><img src="images/guide-measure.webp" alt="騒音測定アプリの使い方と限界"><div class="xbody"><span class="gchip sol">測り方</span><br><p><a href="noise-measurement.html">騒音測定アプリの使い方と限界 →</a></p></div></div>
+<div class="xentry"><img src="images/guide-level.webp" alt="音の大きさの目安｜騒音と認定されるラインはどこ？"><div class="xbody"><span class="gchip sol">大きさの目安</span><br><p><a href="sound-level-guide.html">音の大きさの目安｜騒音と認定されるラインはどこ？ →</a></p></div></div>
+<div class="xentry"><img src="images/guide-faq.webp" alt="よくある質問"><div class="xbody"><span class="gchip sol">よくある質問</span><br><p><a href="faq.html">よくある質問 →</a></p></div></div>
 </div>
 </section>
 <div class="bridge"><span>じゃあ、どうすればいいの？</span></div>
