@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D0PDVWWSFQ"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-D0PDVWWSFQ');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<title>音の大きさの目安｜何dBがうるさいと言えるの？</title>
+<meta name="description" content="音の大きさの目安をまとめました。図書館は約40dB、通常の会話は約60dB、掃除機は約70dB。アプリのしきい値の決め方と、数字だけでは決まらない理由も説明します。判定の基準ではなく、目安としてご覧ください。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="生活音マスキング研究所">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="音の大きさの目安｜何dBがうるさいと言えるの？">
+<meta property="og:description" content="音の大きさの目安をまとめました。図書館は約40dB、通常の会話は約60dB、掃除機は約70dB。アプリのしきい値の決め方と、数字だけでは決まらない理由も説明します。判定の基準ではなく、目安としてご覧ください。">
+<meta property="og:url" content="https://seikatsuon-noise.github.io/masking-lab/sound-level-guide.html">
+<meta property="og:image" content="https://seikatsuon-noise.github.io/masking-lab/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="音の大きさの目安｜何dBがうるさいと言えるの？">
+<meta name="twitter:description" content="音の大きさの目安をまとめました。図書館は約40dB、通常の会話は約60dB、掃除機は約70dB。アプリのしきい値の決め方と、数字だけでは決まらない理由も説明します。判定の基準ではなく、目安としてご覧ください。">
+<meta name="twitter:image" content="https://seikatsuon-noise.github.io/masking-lab/ogp.jpg">
+<style>
+:root{--navy:#0b1526;--navy2:#13243f;--card:#162c4d;--line:#2c476e;--ink:#eef2f7;--soft:#c3d0e2;--amber:#ffb347;--amber2:#ffd08a;--teal:#7fd4c1}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:var(--navy);color:var(--ink);line-height:1.85}
+a{color:var(--amber2)}
+header{position:relative;overflow:hidden;padding:64px 20px 56px;text-align:center;background:radial-gradient(600px 260px at 78% 18%,rgba(255,211,138,.28),transparent 60%),radial-gradient(500px 220px at 12% 8%,rgba(127,212,193,.18),transparent 60%),linear-gradient(180deg,#1a3358,#0b1526)}
+header:before{content:"";position:absolute;top:22px;right:11%;width:62px;height:62px;border-radius:50%;background:transparent;box-shadow:20px 10px 0 0 #ffe9b8;filter:drop-shadow(0 0 18px rgba(255,211,138,.55));transform:rotate(-18deg)}
+header:after{content:"✦　✦　　✦　✦　　　✦　✦";position:absolute;top:18px;left:8%;color:#8fb4d8;letter-spacing:8px;opacity:.7}
+header h1{position:relative;margin:0 0 8px;font-size:38px;line-height:1.3;letter-spacing:.02em}
+header.sub{position:relative;margin:0 0 16px;color:var(--amber2);font-weight:700;letter-spacing:.14em;font-size:14px}
+header p.lead{position:relative;margin:0 auto;max-width:680px;color:#dbe6f2}
+main{max-width:860px;margin:0 auto;padding:8px 20px 56px}
+.card{background:linear-gradient(180deg,#182f52,#142846);border:1px solid var(--line);border-radius:18px;padding:26px;margin:24px 0;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+.card h2{margin:0 0 14px;font-size:23px}
+.card h2 span{color:var(--teal)}
+.worries{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.worry{background:#0f2140;border:1px solid #2c476e;border-radius:14px;padding:18px;transition:transform.15s}
+.worry:hover{transform:translateY(-3px);border-color:#5b86b8}
+.worry.icon{font-size:30px;line-height:1}
+.worry strong{display:block;font-size:18px;margin:8px 0 6px}
+.worry p{margin:0;color:var(--soft);font-size:15px}
+.btn{display:inline-block;background:var(--amber);color:#1a1a1a;font-weight:800;text-decoration:none;padding:12px 22px;border-radius:999px;margin-top:14px;box-shadow:0 6px 18px rgba(255,179,71,.35)}
+.btn:hover{background:var(--amber2)}
+.video{border-left:4px solid var(--amber);padding-left:16px}
+.pill{display:inline-block;background:#1e3d66;color:#cfe3ff;border-radius:999px;padding:2px 10px;font-size:13px;margin:0 6px 6px 0}
+.note{font-size:14px;color:var(--soft)}
+footer{border-top:1px solid var(--line);padding:24px 20px;text-align:center;font-size:14px;color:var(--soft)}
+@media(max-width:560px){header h1{font-size:30px}header:before{right:2%;width:44px;height:44px;box-shadow:14px 7px 0 0 #ffe9b8}}
+.hero{margin:24px 0 0;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.hero img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.hero figcaption{padding:10px 16px;font-size:14px;color:var(--soft);background:#0f2140}
+.hero-css{margin:24px 0 0;border-radius:18px;border:1px solid var(--line);padding:36px 20px;text-align:center;font-size:52px;background:linear-gradient(135deg,#1a3358,#13243f)}
+.summary{background:#0f2140;border:1px solid #2c476e;border-radius:18px;padding:20px 26px;margin:24px 0}
+.summary h2{margin:0 0 10px;font-size:20px}
+.summary ul{margin:0;padding-left:20px}
+.summary li{margin:6px 0}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8420931320409991" crossorigin="anonymous"></script>
+
+<style id="readability-improvements">
+/* Readability improvements: CSS only. Content, links and structure are unchanged.
+   Color roles: navy/white = base, amber = action/key points, teal = reference links/focus. */
+html{scroll-behavior:smooth}
+body{font-size:17px;line-height:1.95;letter-spacing:.01em;background:linear-gradient(180deg,#0d1a30 0,var(--navy) 340px);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+main{max-width:840px;padding:12px 22px 72px}
+main p{color:#d8e3f0;margin:0 0 1.8em}
+main strong{color:#ffffff;font-weight:750}
+main li{line-height:1.85;margin:.55em 0;color:#d8e3f0}
+main a:not(.btn){text-underline-offset:3px;text-decoration-thickness:1px}
+main a:not(.btn):hover{color:#ffe1ad}
+.card p a:not(.btn),.card li a:not(.btn),.summary li a:not(.btn){color:#9fe3d4}
+a:focus-visible,.btn:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.card{background:linear-gradient(180deg,#1b3459,#172d4e);border-color:#3a5a86;padding:30px 32px;margin:28px 0;box-shadow:0 10px 24px rgba(0,0,0,.22)}
+.summary,.quick{background:#122845;padding:24px 28px;margin:28px 0;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.quick{border-color:rgba(255,179,71,.78)}
+.card h2{font-size:24px;line-height:1.45;margin:0 0 16px;padding-bottom:10px;border-bottom:1px solid rgba(127,212,193,.25)}
+.summary h2,.quick h2,.toc h2{border-bottom:none;padding-bottom:0}
+.card h3{font-size:19px;line-height:1.55;margin:26px 0 8px;color:#ffd9a0}
+.summary h2,.quick h2{font-size:21px}
+.summary li,.quick li{margin:.5em 0}
+.note{font-size:.92rem;line-height:1.8;color:#bdcddd!important}
+.tbl{font-size:15.5px;line-height:1.75;margin:18px 0}
+.tbl th,.tbl td{padding:12px 14px;border-color:#3a5a86}
+.tbl th{background:#10233f;color:#ffd9a0}
+.tbl td{color:#d8e3f0}
+.tbl tr:nth-child(even) td{background:rgba(255,255,255,.025)}
+.faq dt{font-size:17px;line-height:1.6;margin:22px 0 6px;color:#ffd9a0}
+.faq dd{margin:0 0 14px;color:#d8e3f0}
+.btn{padding:13px 24px;box-shadow:0 6px 16px rgba(255,179,71,.28)}
+section[id]{scroll-margin-top:20px}
+@media(max-width:640px){
+  body{font-size:16px;line-height:1.9}
+  main{padding:8px 14px 56px}
+  header{padding:48px 16px 42px}
+  .card{padding:22px 18px;margin:20px 0;border-radius:16px}
+  .summary,.quick{padding:20px 18px;margin:20px 0}
+  .card h2{font-size:22px}
+  .tbl{font-size:14.5px}
+  .tbl th,.tbl td{padding:9px 10px}
+}
+</style>
+</head>
+<body>
+<header>
+<p class="sub">生活音マスキング研究所</p>
+<h1>音の大きさの目安</h1>
+<p class="lead">気になる音を測ってみたら、60dBと出た。<br>これって、うるさいほうなの？</p>
+<p><a class="btn" href="index.html">トップに戻る</a></p>
+</header>
+<main>
+<figure class="hero"><img src="images/noise-meter.webp" alt="スマートフォンの騒音測定画面のイラスト"></figure>
+<section class="summary"><h2>この記事の要点</h2><ul><li>身近な音の大きさには、一般的な目安があります。図書館は約40dB、通常の会話は約60dB、掃除機は約70dBです。</li><li>ただ、うるさいかどうかは、数字だけでは決まりません。時間帯や音の種類、続く時間でも変わります。</li><li>録音アプリのしきい値は、普段の部屋の音より少し上に置くのが基本です。</li></ul></section>
+
+<section class="card"><h2>身近な音の大きさの目安</h2><p>音の大きさは、デシベル（dB）という単位で表されます。<br>身近な音だと、だいたいこのくらいが目安です。</p>
+<table class="tbl"><tr><th>大きさの目安</th><th>音の例</th></tr>
+<tr><td>約20dB</td><td>木の葉のふれ合う音</td></tr>
+<tr><td>約30dB</td><td>ささやき声</td></tr>
+<tr><td>約40dB</td><td>図書館の中</td></tr>
+<tr><td>約50dB</td><td>静かな事務所</td></tr>
+<tr><td>約60dB</td><td>通常の会話</td></tr>
+<tr><td>約70dB</td><td>掃除機の音</td></tr>
+<tr><td>約80dB</td><td>目覚まし時計、電車の車内</td></tr></table>
+<p>これは、一般に紹介されている目安を並べたものです。<br>測り方や環境で前後するので、「○dB以上は騒音」と線を引くための表ではありません。<br>自分の測った数字が、だいたいどの辺りなのかを見るために使ってください。</p></section>
+
+<section class="card"><h2>録音アプリのしきい値の決め方</h2><p>自動で録音するアプリでは、「何dBを超えたら録音を始めるか」の設定（しきい値）で迷うと思います。<br>決め方のコツは、まず普段の部屋の音を見ることです。<br>何も起きていないときの表示が、その部屋の土台の大きさです。<br>しきい値は、その土台より少し上に置きます。</p><p>目安として、土台より10dBほど高い値にしておくと、ファンや冷蔵庫などの常時の音では録音が始まらず、気になる音のときだけ記録しやすくなります。<br>たとえば、普段が45dB前後の部屋なら、55dBくらいです。</p><p>アプリの利用者の方からは、こんな例も届いています。<br>初期設定の55dBでは、自分の部屋の生活音でも録音が始まってしまった。<br>そこで約65dBまで上げたら、境目が合うようになったそうです。<br>土台の大きさは部屋ごとに違うので、しきい値の正解も部屋ごとに違います。<br>数日試して、録音されすぎるなら上げる、残らないなら下げる、と調整してみてください。</p></section>
+
+<section class="card"><h2>数字だけでは決まらないこと</h2><p>同じ60dBでも、昼の会話と、深夜の物音では、受け止め方がまるで違います。<br>うるささは、大きさだけでは決まらないのです。<br>時間帯、音の種類、続く時間、繰り返す頻度。<br>こうした条件で、感じ方は大きく変わります。</p><p>たとえば、短く鋭い突発音は、数字以上に気になります。<br>話し声のように意味が分かってしまう音も、数字のわりには耳に残ります。<br>逆に、一定の大きさでも、短時間で終わる音なら、やり過ごせることもあります。</p><p>裁判でも、音の大きさだけで判断されるわけではありません。<br>時間帯や頻度、地域の様子、対策をしてきたかどうかなどを合わせて、「受忍限度」という考え方で判断されます。<br>つまり、我慢の限度を超えているかどうかを、総合的に見るということです。<br>だから、「○dBを超えたら騒音」という一律の線引きは、どこにもありません。</p></section>
+
+<section class="card"><h2>スマホで測った数字の読み方</h2><p>スマホのマイクは、騒音を測るための専用の測定器ではありません。<br>機種やアプリによって、同じ音でも数字が変わります。<br>測った数字は、正確な値ではなく、大きさの目安として読んでください。<br>測り方の工夫や、数字を管理会社に伝えるときの話は、別の記事にまとめています。</p><p>→ <a href="noise-measurement.html">騒音測定アプリの使い方と限界</a></p></section>
+
+<section class="card"><h2>🔗 関連ページ</h2><p>・<a href="noise-measurement.html">騒音測定アプリの使い方と限界｜測った数字は証拠になる？</a><br>・<a href="noise-record.html">騒音の記録シート｜日時・音の種類・続いた時間を書き留める</a><br>・<a href="app.html">Web版「騒音測定器（自動録音）」｜ブラウザで使える測定ツール</a></p></section>
+<section class="card"><h2>⚠️ 注意</h2><p>このページの内容は、法律の判断ではありません。<br>数字は目安として扱い、法的な判断が必要な場合は、専門家への相談をご検討ください。</p></section>
+
+</main>
+<footer>
+<p>生活音マスキング研究所 ｜ <a href="https://www.youtube.com/channel/UCKU01zWV-dRVQAz9hM3GKBg" target="_blank" rel="noopener noreferrer">YouTubeチャンネル</a> ｜ <a href="privacy.html">プライバシーポリシー</a> ｜ <a href="disclaimer.html">免責事項</a> ｜ <a href="contact.html">お問い合わせ</a></p>
+<p class="note">このサイトでは、今後、アフィリエイトリンクを掲載する場合があります。その場合は、広告であることを明記します。</p>
+</footer>
+</body>
+</html>
