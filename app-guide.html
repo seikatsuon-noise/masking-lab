@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D0PDVWWSFQ"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-D0PDVWWSFQ');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<title>騒音を測る道具のご案内｜Web版とアプリ版</title>
+<meta name="description" content="騒音を測る道具は2つ。ブラウザで今すぐ測れるWeb版と、しきい値を超えた音だけ自動で録音するAndroidアプリ版（クローズドテスト中）をご案内します。アプリの使い方、更新履歴、テスト参加の方法もまとめました。">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="生活音マスキング研究所">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="騒音を測る道具のご案内｜Web版とアプリ版">
+<meta property="og:description" content="騒音を測る道具は2つ。ブラウザで今すぐ測れるWeb版と、しきい値を超えた音だけ自動で録音するAndroidアプリ版（クローズドテスト中）をご案内します。アプリの使い方、更新履歴、テスト参加の方法もまとめました。">
+<meta property="og:url" content="https://seikatsuon-noise.github.io/masking-lab/app-guide.html">
+<meta property="og:image" content="https://seikatsuon-noise.github.io/masking-lab/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="騒音を測る道具のご案内｜Web版とアプリ版">
+<meta name="twitter:description" content="騒音を測る道具は2つ。ブラウザで今すぐ測れるWeb版と、しきい値を超えた音だけ自動で録音するAndroidアプリ版（クローズドテスト中）をご案内します。アプリの使い方、更新履歴、テスト参加の方法もまとめました。">
+<meta name="twitter:image" content="https://seikatsuon-noise.github.io/masking-lab/ogp.jpg">
+<style>
+:root{--navy:#0b1526;--navy2:#13243f;--card:#162c4d;--line:#2c476e;--ink:#eef2f7;--soft:#c3d0e2;--amber:#ffb347;--amber2:#ffd08a;--teal:#7fd4c1}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:var(--navy);color:var(--ink);line-height:1.85}
+a{color:var(--amber2)}
+header{position:relative;overflow:hidden;padding:64px 20px 56px;text-align:center;background:radial-gradient(600px 260px at 78% 18%,rgba(255,211,138,.28),transparent 60%),radial-gradient(500px 220px at 12% 8%,rgba(127,212,193,.18),transparent 60%),linear-gradient(180deg,#1a3358,#0b1526)}
+header:before{content:"";position:absolute;top:22px;right:11%;width:62px;height:62px;border-radius:50%;background:transparent;box-shadow:20px 10px 0 0 #ffe9b8;filter:drop-shadow(0 0 18px rgba(255,211,138,.55));transform:rotate(-18deg)}
+header:after{content:"✦　✦　　✦　✦　　　✦　✦";position:absolute;top:18px;left:8%;color:#8fb4d8;letter-spacing:8px;opacity:.7}
+header h1{position:relative;margin:0 0 8px;font-size:38px;line-height:1.3;letter-spacing:.02em}
+header.sub{position:relative;margin:0 0 16px;color:var(--amber2);font-weight:700;letter-spacing:.14em;font-size:14px}
+header p.lead{position:relative;margin:0 auto;max-width:680px;color:#dbe6f2}
+main{max-width:860px;margin:0 auto;padding:8px 20px 56px}
+.card{background:linear-gradient(180deg,#182f52,#142846);border:1px solid var(--line);border-radius:18px;padding:26px;margin:24px 0;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+.card h2{margin:0 0 14px;font-size:23px}
+.card h2 span{color:var(--teal)}
+.worries{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.worry{background:#0f2140;border:1px solid #2c476e;border-radius:14px;padding:18px;transition:transform.15s}
+.worry:hover{transform:translateY(-3px);border-color:#5b86b8}
+.worry.icon{font-size:30px;line-height:1}
+.worry strong{display:block;font-size:18px;margin:8px 0 6px}
+.worry p{margin:0;color:var(--soft);font-size:15px}
+.btn{display:inline-block;background:var(--amber);color:#1a1a1a;font-weight:800;text-decoration:none;padding:12px 22px;border-radius:999px;margin-top:14px;box-shadow:0 6px 18px rgba(255,179,71,.35)}
+.btn:hover{background:var(--amber2)}
+.video{border-left:4px solid var(--amber);padding-left:16px}
+.pill{display:inline-block;background:#1e3d66;color:#cfe3ff;border-radius:999px;padding:2px 10px;font-size:13px;margin:0 6px 6px 0}
+.note{font-size:14px;color:var(--soft)}
+footer{border-top:1px solid var(--line);padding:24px 20px;text-align:center;font-size:14px;color:var(--soft)}
+@media(max-width:560px){header h1{font-size:30px}header:before{right:2%;width:44px;height:44px;box-shadow:14px 7px 0 0 #ffe9b8}}
+.hero{margin:24px 0 0;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.hero img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.hero figcaption{padding:10px 16px;font-size:14px;color:var(--soft);background:#0f2140}
+.hero-css{margin:24px 0 0;border-radius:18px;border:1px solid var(--line);padding:36px 20px;text-align:center;font-size:52px;background:linear-gradient(135deg,#1a3358,#13243f)}
+.summary{background:#0f2140;border:1px solid #2c476e;border-radius:18px;padding:20px 26px;margin:24px 0}
+.summary h2{margin:0 0 10px;font-size:20px}
+.summary ul{margin:0;padding-left:20px}
+.summary li{margin:6px 0}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8420931320409991" crossorigin="anonymous"></script>
+
+<style id="readability-improvements">
+/* Readability improvements: CSS only. Content, links and structure are unchanged.
+   Color roles: navy/white = base, amber = action/key points, teal = reference links/focus. */
+html{scroll-behavior:smooth}
+body{font-size:17px;line-height:1.95;letter-spacing:.01em;background:linear-gradient(180deg,#0d1a30 0,var(--navy) 340px);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+main{max-width:840px;padding:12px 22px 72px}
+main p{color:#d8e3f0;margin:0 0 1.8em}
+main strong{color:#ffffff;font-weight:750}
+main li{line-height:1.85;margin:.55em 0;color:#d8e3f0}
+main a:not(.btn){text-underline-offset:3px;text-decoration-thickness:1px}
+main a:not(.btn):hover{color:#ffe1ad}
+.card p a:not(.btn),.card li a:not(.btn),.summary li a:not(.btn){color:#9fe3d4}
+a:focus-visible,.btn:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.card{background:linear-gradient(180deg,#1b3459,#172d4e);border-color:#3a5a86;padding:30px 32px;margin:28px 0;box-shadow:0 10px 24px rgba(0,0,0,.22)}
+.summary,.quick{background:#122845;padding:24px 28px;margin:28px 0;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.quick{border-color:rgba(255,179,71,.78)}
+.card h2{font-size:24px;line-height:1.45;margin:0 0 16px;padding-bottom:10px;border-bottom:1px solid rgba(127,212,193,.25)}
+.summary h2,.quick h2,.toc h2{border-bottom:none;padding-bottom:0}
+.card h3{font-size:19px;line-height:1.55;margin:26px 0 8px;color:#ffd9a0}
+.summary h2,.quick h2{font-size:21px}
+.summary li,.quick li{margin:.5em 0}
+.note{font-size:.92rem;line-height:1.8;color:#bdcddd!important}
+.tbl{font-size:15.5px;line-height:1.75;margin:18px 0}
+.tbl th,.tbl td{padding:12px 14px;border-color:#3a5a86}
+.tbl th{background:#10233f;color:#ffd9a0}
+.tbl td{color:#d8e3f0}
+.tbl tr:nth-child(even) td{background:rgba(255,255,255,.025)}
+.faq dt{font-size:17px;line-height:1.6;margin:22px 0 6px;color:#ffd9a0}
+.faq dd{margin:0 0 14px;color:#d8e3f0}
+.btn{padding:13px 24px;box-shadow:0 6px 16px rgba(255,179,71,.28)}
+section[id]{scroll-margin-top:20px}
+@media(max-width:640px){
+  body{font-size:16px;line-height:1.9}
+  main{padding:8px 14px 56px}
+  header{padding:48px 16px 42px}
+  .card{padding:22px 18px;margin:20px 0;border-radius:16px}
+  .summary,.quick{padding:20px 18px;margin:20px 0}
+  .card h2{font-size:22px}
+  .tbl{font-size:14.5px}
+  .tbl th,.tbl td{padding:9px 10px}
+}
+</style>
+</head>
+<body>
+<header>
+<p class="sub">生活音マスキング研究所</p>
+<h1>騒音を測る道具のご案内</h1>
+<p class="lead">気になる音を、測って、記録に残せたら。<br>ブラウザのWeb版と、自動で録音するアプリ版があります。</p>
+<p><a class="btn" href="index.html">トップに戻る</a></p>
+</header>
+<main>
+<section class="summary"><h2>この記事の要点</h2><ul><li>測る道具は2つあります。ブラウザで今すぐ測れるWeb版と、自動で録音するAndroidアプリ版です。</li><li>アプリ版は、しきい値を超えた音だけを自動で録音し、日時やピーク値を整理して残せます。</li><li>アプリ版は現在クローズドテスト中です。テストにご協力いただける方を募集しています。</li><li>どちらの道具でも、数字は目安です。専門の騒音計で校正した値ではありません。</li></ul></section>
+
+<section class="card"><h2>測り方は2つあります</h2><h3>Web版（ブラウザ）</h3><p>パソコンやスマホのブラウザで開くだけで、今の音の大きさが目安で表示されます。<br>インストールは不要です。<br>「今この瞬間、どれくらいの大きさなのか」を手軽に見たいときに向いています。</p><p>→ <a href="app.html">Web版「騒音測定器（自動録音）」を開く</a></p><h3>Androidアプリ版</h3><p>見守りを開始しておくと、しきい値を超えた音だけを自動で録音してくれます。<br>寝ている間や、留守にしている間の音も記録に残せます。<br>記録を整理して、書き出すところまでしたいなら、こちらです。</p><p>アプリ版は現在、公開前の<strong>クローズドテスト中</strong>です。<br>実際に使ってくださる方の感想を聞きながら、少しずつ直しています。<br>テストにご協力いただける方は、下の「クローズドテスト参加のご案内」をご覧ください。</p><p>→ <a href="#test">クローズドテスト参加のご案内へ</a></p></section>
+
+<section class="card"><h2>アプリでできること</h2><p><img src="images/app-icon.webp" alt="騒音測定器（自動録音）のアイコン" style="width:84px;height:84px;border-radius:20px;vertical-align:middle;margin-right:14px">Androidアプリ<strong>「騒音測定器（自動録音）」</strong>でできることをまとめました。</p><p><img src="images/app-feature.webp" alt="騒音測定器（自動録音）の紹介画像" style="display:block;width:100%;height:auto;border-radius:12px"></p><ul><li><strong>しきい値を超えたときだけ自動録音</strong>します。<br>録音は、音が検出される少し前から始まるので、出だしも残せます。<br>近いタイミングの検出は、1件の記録にまとまります。</li><li>日時、開始時刻、継続時間、ピーク値、平均値を自動で記録します。<br>あとから記録を見返すとき、何が起きたかたどりやすくなります。</li><li>今の音の大きさを、数値とグラフで表示します。<br>レベル履歴は、最大で<strong>15時間分</strong>まで見られます。</li><li>どの周波数帯域が強いかを、「低音／中低音／中音／高音」の4つで表示します。<br>強い帯域に応じて、マスキング音を選ぶときの傾向も示します。<br>帯域の表示は、相対的な目安として見てください。</li><li>記録の再生、メモの編集、削除ができます。</li><li>記録は、ZIPやCSV、「騒音の記録シート」の形で書き出せます。<br>管理会社などへ相談するときの資料づくりに使えます。</li></ul><p>録音した音や記録、設定は、すべて端末の中に保存されます。<br>運営者のサーバーへ送られることはありません。<br>アプリには広告が表示され、広告の配信のために、Google AdMobが広告IDなどを取得します。</p></section>
+
+<section class="card"><h2>使い方（4ステップ）</h2><ol><li>アプリを開いて測定をはじめます。<br>今の音の大きさと、強い帯域が表示されます。</li><li>しきい値を置きます。<br>目安は、普段の部屋の音（土台）より<strong>10dBほど高い値</strong>です。<br>置き方のコツは、<a href="sound-level-guide.html">音の大きさの目安</a>にまとめました。</li><li>見守り中は、しきい値を超えた音だけが自動で録音されます。</li><li>記録は一覧で確認できます。<br>再生やメモの編集のほか、記録シート・CSV・PDFへの書き出しもできます。</li></ol></section>
+
+<section class="card"><h2>画面の紹介</h2><p>実際のアプリの画面です。<br>表示は、今後少し変わることがあります。</p><div class="worries"><div class="worry"><img src="images/app-ss-home.webp" alt="測定画面" style="display:block;width:100%;height:auto;border-radius:10px"><strong>測定画面</strong><p>今の音の大きさとグラフ、4つの帯域としきい値を表示します。</p></div><div class="worry"><img src="images/app-ss-measuring.webp" alt="見守り中の画面" style="display:block;width:100%;height:auto;border-radius:10px"><strong>見守り中</strong><p>しきい値を超えた音を、自動で録音している状態です。</p></div><div class="worry"><img src="images/app-ss-list.webp" alt="記録の一覧画面" style="display:block;width:100%;height:auto;border-radius:10px"><strong>記録の一覧</strong><p>日時や継続時間、ピーク値が自動で並びます。</p></div><div class="worry"><img src="images/app-ss-sheet.webp" alt="記録シートの画面" style="display:block;width:100%;height:auto;border-radius:10px"><strong>記録シート</strong><p>記録を表の形にまとめられます。書き出しもここからできます。</p></div><div class="worry"><img src="images/app-ss-settings.webp" alt="設定画面" style="display:block;width:100%;height:auto;border-radius:10px"><strong>設定</strong><p>しきい値や録音の条件を変えられます。注意書きもここにあります。</p></div></div></section>
+
+<section class="card"><h2>更新履歴</h2><p>クローズドテストで、テスターの皆さんに公開してきた版の履歴です。<br>いただいた感想やご指摘を受けて、少しずつ直してきました。</p>
+<table class="tbl"><tr><th>版</th><th>公開日</th><th>主な変更</th></tr>
+<tr><td>1.0.17</td><td>2026-12-13</td><td>問い合わせダイアログの文字色を修正／記録の一覧を表に出力するボタンを追加／広告はバナーだけに</td></tr>
+<tr><td>1.0.14</td><td>2026-12-13</td><td>お問い合わせをダイアログの3択に変更／グラフのしきい値のタッチ判定を改善／「音の大きさの目安」へのリンクを追加</td></tr>
+<tr><td>1.0.5</td><td>2026-12-13</td><td>お問い合わせ先のメールアドレスを修正</td></tr>
+<tr><td>1.0.4</td><td>2026-12-13</td><td>ダイアログや表示まわりの修正／設定画面にお問い合わせへの導線を追加</td></tr>
+<tr><td>1.0.3</td><td>2026-12-08</td><td>提出用ZIPの書き出し／記録シートのPDF書き出し・共有／「相談の進め方の例」ページを追加</td></tr>
+<tr><td>1.0.2</td><td>2026-12-05</td><td>テーマカラー6色を追加／音の種類の変更方法を改善</td></tr>
+<tr><td>1.0.1</td><td>2026-11-26</td><td>クローズドテストを開始</td></tr></table></section>
+
+<section class="card" id="test"><h2>クローズドテスト参加のご案内</h2><p>アプリ版は、まだ公開前のテスト版です。<br>実際に使ってみて、感想を聞かせていただける方を探しています。<br>Androidのスマホをお持ちでしたら、どなたでも参加できます。</p><h3>参加の手順</h3><ol><li><a href="https://groups.google.com/g/seikatsuon-noise-testers" target="_blank" rel="noopener">専用Googleグループ</a>に参加します。</li><li>参加リンクを開いて、テストへの参加を選びます。<br><a href="https://play.google.com/apps/testing/jp.seikatsuon.noiseapp">https://play.google.com/apps/testing/jp.seikatsuon.noiseapp</a></li><li>Google Playからアプリをインストールします。<br>そのまま<strong>14日間以上</strong>入れたままにして、時々使ってみてください。</li></ol><h3>お願いと注意</h3><p>・Android専用です。iPhoneでは使えません。<br>・アプリには広告が表示されます。<br>・録音のために、マイクの許可が必要です。<br>・感想やお気づきの点は、<a href="contact.html">お問い合わせフォーム</a>から送っていただけると助かります。</p></section>
+
+<section class="card"><h2>🔗 関連ページ</h2><p>・<a href="noise-measurement.html">騒音測定アプリの使い方と限界｜測った数字は証拠になる？</a><br>・<a href="sound-level-guide.html">音の大きさの目安｜騒音と認定されるラインはどこ？</a><br>・<a href="noise-record.html">騒音の記録シート｜日時・音の種類・続いた時間を書き留める</a><br>・<a href="app.html">Web版「騒音測定器（自動録音）」｜ブラウザで使える測定ツール</a></p></section>
+<section class="card"><h2>⚠️ 注意</h2><p>このページの内容は、法律の判断ではありません。<br>数字は目安として扱い、法的な判断が必要な場合は、専門家への相談をご検討ください。</p></section>
+</main>
+<footer>
+<p>生活音マスキング研究所 ｜ <a href="https://www.youtube.com/channel/UCKU01zWV-dRVQAz9hM3GKBg" target="_blank" rel="noopener noreferrer">YouTubeチャンネル</a> ｜ <a href="privacy.html">プライバシーポリシー</a> ｜ <a href="disclaimer.html">免責事項</a> ｜ <a href="contact.html">お問い合わせ</a></p>
+<p class="note">このサイトでは、今後、アフィリエイトリンクを掲載する場合があります。その場合は、広告であることを明記します。</p>
+</footer>
+</body>
+</html>
